@@ -1,0 +1,8 @@
+{
+  "name": "ep-video-pipeline",
+  "private": true,
+  "description": "Capture tools for the robotics demo videos (Playwright for Foxglove desktop and the dashboard)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}

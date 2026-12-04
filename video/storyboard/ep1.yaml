@@ -1,0 +1,201 @@
+# Episode 1 "Scout": a Unitree Go2 with a 360-degree camera and lidar kit maps the
+# simulated store, navigates, detects products and fills the shelf inventory.
+#
+# `scripts/build.sh ep1` reads this file. Paths are relative to the video/ directory.
+# Editing a segment and re-running rebuilds the videos. A capture is reused while its
+# source entry is unchanged; `--recapture` forces new captures.
+#
+# Geometry: rects are [x, y, w, h] in output pixels, crops are [x, y, w, h] in
+# source pixels (1920x1080 captures). Keys 16x9 and 4x5 select the output.
+# In 4x5 the top 150 px hold the tags and the bottom 150 px the hints.
+
+episode: ep1
+version: v0
+fps: 30
+transition: 0.5            # crossfade between segments, seconds
+
+outputs:
+  16x9: [1920, 1080]
+  4x5: [1080, 1350]
+
+style:
+  font: /usr/share/fonts/truetype/lato/Lato-Bold.ttf
+  font_medium: /usr/share/fonts/truetype/lato/Lato-Medium.ttf
+  text: "#FFFFFF"
+  accent: "#38BDF8"        # hint bar and title rule
+  real: "#22C55E"          # tag colour for real data
+  placeholder: "#F59E0B"   # tag colour for placeholder content
+  panel: "#0B0F14"         # card, band and letterbox background (also the Foxglove 3D background)
+  safe_margin: 0.05        # fraction of the output width kept clear at the edges
+  draft_mark: "v0 DRAFT"   # small mark in the top-right corner of every segment; "" hides it
+
+# The rehearsal MCAP stands in for the robot software that does not exist yet.
+# make_rehearsal.py merges it with the real bridge recording.
+rehearsal:
+  real_mcap: work/rec/ep1_real.mcap         # recorded by record_bridge.py; optional
+  out: work/mcap/ep1.mcap
+  start_delay: 2.0          # seconds of real data before the scripted route starts
+  speed: 1.2                # m/s along the scripted route
+  scan_range: 9.0           # m, range of the simulated scan that reveals the map
+  map_hz: 2.0
+  camera: front             # scout camera that gets the projected product boxes
+  detect_range: [0.6, 6.0]  # m, products projected into the camera image
+  # Scripted route through the four aisles, map frame, metres.
+  route:
+    - [5.0, -1.47]
+    - [5.0, -4.41]
+    - [20.6, -4.41]
+    - [20.6, -1.47]
+    - [6.2, -1.47]
+    - [6.2, 1.47]
+    - [20.6, 1.47]
+    - [20.6, 4.41]
+    - [5.0, 4.41]
+
+# Topics record_bridge.py takes from the sim host's bridge (`build.sh ep1 --record`).
+record:
+  duration: 90
+  topics:
+    - '^/tf$'
+    - '^/tf_static$'
+    - '^/go2_01/(odom|joint_states|lidar/points)$'
+    - '^/go2_01/cameras/(front|left|right)/(image_raw/compressed|camera_info)$'
+    - '^/store/cctv/cam0[35]/image_raw/compressed$'
+    - '^/(go2_02|go2_03|g1_01)/odom$'
+
+# Capture sources. Each one becomes work/clips/<id>.mp4.
+sources:
+  title_bg:
+    type: image
+    path: work/scene/renders/closeup_go2_01.png
+  end_bg:
+    type: image
+    path: work/scene/renders/fleet_cinematic.png
+  dash_cctv:
+    type: dashboard
+    mode: auto              # live when the bridge answers, else mock
+    view: cctv
+    duration: 14
+  dash_inventory:
+    type: dashboard
+    mode: mock              # live inventory is static ground truth today
+    view: inventory
+    duration: 16
+    actions:                # aisle filter chips, as an operator would click them
+      - {at: 3.0, click: "A2"}
+      - {at: 6.5, click: "Empty only"}
+      - {at: 10.0, click: "All aisles"}
+  cctv_feed:
+    type: mcap_images
+    mcap: work/mcap/ep1.mcap
+    topic: /store/cctv/cam03/image_raw/compressed
+  scout_front:
+    type: mcap_images
+    mcap: work/mcap/ep1.mcap
+    topic: /go2_01/cameras/front/image_raw/compressed
+  fox_mapping:
+    type: foxglove
+    mcap: work/mcap/ep1.mcap
+    tab: Mapping
+    speed: 2                # Foxglove playback speed; software rendering plays slower
+    duration: 80            # wall-clock seconds captured
+  fox_detect:
+    type: foxglove
+    mcap: work/mcap/ep1.mcap
+    tab: Detection
+    speed: 2
+    duration: 24
+
+segments:
+  - id: title
+    type: card
+    background: title_bg
+    duration: 4
+    kicker: "EPISODE 1  ·  v0 DRAFT"
+    title: "Scout"
+    subtitle: "A Unitree Go2 maps a store\nand counts its shelves"
+    footer: "NVIDIA Isaac Sim  ·  ROS 2"
+
+  - id: cctv_wall
+    duration: 9
+    tiles:
+      - source: dash_cctv
+        in: 2
+        crop: {16x9: [0, 0, 1920, 1080], 4x5: [16, 70, 1000, 990]}
+    tags_from_source: dash_cctv   # REAL when the dashboard ran live, PLACEHOLDER when mock
+    hints:
+      - {text: "Live CCTV from the simulated store", at: 0.4, until: 4.6}
+      - {text: "Eight cameras, streamed over ROS 2", at: 4.8, until: 8.6}
+
+  - id: mapping
+    duration: 15
+    tiles:
+      - source: cctv_feed
+        in: 4
+        fit: cover
+        label: "Isaac Sim  ·  CCTV cam 03"
+        rect: {16x9: [0, 0, 800, 450], 4x5: [0, 150, 536, 302]}
+      - source: scout_front
+        in: 4
+        fit: cover
+        label: "Isaac Sim  ·  scout front camera"
+        rect: {16x9: [0, 458, 800, 450], 4x5: [544, 150, 536, 302]}
+      - source: fox_mapping
+        in: 3
+        timelapse: 4        # data seconds per video second, from the capture's measured rate
+        fit: contain
+        crop: [0, 140, 1100, 860]
+        label: "Foxglove  ·  {timelapse}x timelapse"
+        rect: {16x9: [808, 0, 1112, 1080], 4x5: [0, 460, 1080, 740]}
+    tags:
+      - {kind: real, text: "REAL: Isaac Sim cameras, lidar, robot pose"}
+      - {kind: placeholder, text: "PLACEHOLDER: SLAM, Nav2 and walking are a scripted rehearsal"}
+    hints:
+      - {text: "RTAB-Map SLAM builds the store map", at: 0.4, until: 7.2}
+      - {text: "Nav2 costmaps and path", at: 7.4, until: 14.6}
+
+  - id: detection
+    duration: 11
+    tiles:
+      - source: fox_detect
+        in: 4
+        fit: contain
+        crop: {16x9: [0, 110, 1920, 890], 4x5: [0, 215, 1265, 712]}
+        rect: {4x5: [0, 150, 1080, 608]}
+      - source: fox_detect
+        in: 4
+        only: 4x5
+        fit: cover
+        crop: [1268, 165, 650, 366]
+        rect: {4x5: [0, 766, 536, 302]}
+      - source: fox_detect
+        in: 4
+        only: 4x5
+        fit: cover
+        crop: [1268, 611, 650, 366]
+        rect: {4x5: [544, 766, 536, 302]}
+    tags:
+      - {kind: real, text: "REAL: the scout's cameras in Isaac Sim"}
+      - {kind: placeholder, text: "PLACEHOLDER: boxes projected from ground truth, no detector yet"}
+    hints:
+      - {text: "Product detection on the robot's cameras", at: 0.4, until: 10.6}
+
+  - id: inventory
+    duration: 10
+    tiles:
+      - source: dash_inventory
+        in: 2
+        crop: {16x9: [0, 0, 1920, 1080], 4x5: [10, 60, 900, 1010]}
+    tags:
+      - {kind: placeholder, text: "PLACEHOLDER: mock inventory updates, not yet from the robot"}
+    hints:
+      - {text: "Inventory updated by the robot", at: 0.4, until: 9.6}
+
+  - id: end
+    type: card
+    background: end_bg
+    duration: 5
+    kicker: "EPISODE 1  ·  SCOUT"
+    title: "Map. Navigate. Count."
+    subtitle: "Built and tested in simulation"
+    footer: "Isaac Sim  ·  ROS 2  ·  RTAB-Map  ·  Nav2  ·  Foxglove"
