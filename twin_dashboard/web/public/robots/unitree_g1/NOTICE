@@ -1,0 +1,6 @@
+Unitree D1-T arm model (URDF and meshes, decimated and converted to GLB).
+
+Source: https://github.com/lakminagamage/unitree_D1-T_arm_gazebo_simulation
+Commit: 9b7dbbed23f9d01605e2ccb61e8deab4ff417ec6, directory src/d1_550_description
+Licence: the package.xml declares <license>BSD</license>. The repository has no
+licence file and names no copyright holder.

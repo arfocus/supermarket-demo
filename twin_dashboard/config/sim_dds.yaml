@@ -1,0 +1,73 @@
+# Live mode over DDS: read the CCTV topics and robot poses that the simulator publishes over ROS 2.
+# Needs a local ROS 2 install and DDS discovery with the sim host. config/sim.yaml uses the bridge instead.
+# The DDS domain comes from ROS_DOMAIN_ID, or else from the manifest's ros.domain_id.
+server:
+  host: 0.0.0.0
+  port: 8090
+
+# Folder holding scene_manifest.json and inventory_ground_truth.json (relative to this file).
+scene:
+  dir: ../fixtures/supermarket
+
+web:
+  dist: ../web/dist
+
+source: ros2
+
+# Limits applied to every camera stream sent to browsers.
+cameras:
+  max_fps: 15
+  max_width: 960
+  jpeg_quality: 72
+
+# ROS 2 topic names. {ns} is replaced by each robot's namespace. Camera topics come from the manifest.
+ros2:
+  pose_topic: /{ns}/odom
+  pose_type: odometry        # odometry | pose_stamped
+  goal_topic: /{ns}/goal_pose
+  mission_topic: /{ns}/mission
+  cmd_vel_topic: /{ns}/cmd_vel
+  clock_topic: /clock
+  stale_after: 3.0           # seconds without a pose before a robot shows offline
+  # raw: sensor_msgs/Image on image_topic. compressed: CompressedImage on image_topic + /compressed.
+  image_transport: compressed
+  # on_demand: subscribe to a camera only while a browser shows it. all: always subscribe.
+  # Raw 1280x720 at 5 Hz is about 14 MB/s per camera, so eight cameras exceed gigabit Ethernet.
+  camera_subscribe: on_demand
+
+# Fleet. model picks the 3D model, joint names and mock gait (unitree_go2 | unitree_g1).
+# payload is what a Go2 carries (scout_360 | d1_arm | tote | none) and sets its role.
+# spawn names a spawn_points[].id in the manifest. A robots[] section in the manifest overrides
+# these entries by id (model, payload, namespace, spawn, topics).
+robots:
+  - id: go2_01
+    name: Go2 · Scout
+    model: unitree_go2
+    payload: scout_360
+    namespace: go2_01
+    spawn: start
+    software_version: 1.1.7
+    color: "#f59e0b"
+  - id: go2_02
+    name: Go2 · Arm
+    model: unitree_go2
+    payload: d1_arm
+    namespace: go2_02
+    spawn: start
+    software_version: 1.1.7
+    color: "#a78bfa"
+  - id: go2_03
+    name: Go2 · Carrier
+    model: unitree_go2
+    payload: tote
+    namespace: go2_03
+    spawn: start
+    software_version: 1.2.0-rc1
+    color: "#34d399"
+  - id: g1_01
+    name: G1 · 01
+    model: unitree_g1
+    namespace: g1_01
+    spawn: dock
+    software_version: 1.4.0-rc2
+    color: "#22d3ee"

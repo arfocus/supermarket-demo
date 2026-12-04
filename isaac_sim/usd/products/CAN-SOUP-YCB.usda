@@ -1,0 +1,44 @@
+#usda 1.0
+(
+    defaultPrim = "Product"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Product" (
+    kind = "component"
+    prepend variantSets = "physics"
+    variants = {
+        string physics = "none"
+    }
+)
+{
+    custom string store:sku = "CAN-SOUP-YCB"
+    def Xform "visual"
+    {
+        double3 xformOp:translate = (0, 0, 0.051)
+        float3 xformOp:rotateXYZ = (-90, 0, -90)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
+        def Xform "ycb" (
+            prepend references = @../vendor/ycb/Axis_Aligned/005_tomato_soup_can.usd@
+        )
+        {
+        }
+    }
+    variantSet "physics" = {
+        "collider" {
+            def Cube "collision" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                token visibility = "invisible"
+                double3 xformOp:translate = (0, 0, 0.051)
+                float3 xformOp:scale = (0.068, 0.068, 0.102)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+        "none" {
+        }
+    }
+}

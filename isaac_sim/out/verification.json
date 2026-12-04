@@ -1,0 +1,197 @@
+{
+ "scene_id": "supermarket_v1",
+ "seed": 7,
+ "facings": 4169,
+ "units": 11746,
+ "standing": {
+  "seconds": 10.0,
+  "robots": [
+   {
+    "namespace": "go2_01",
+    "base_z_start": 0.3473,
+    "base_z_end": 0.3186,
+    "tilt_deg": 1.17,
+    "xy_drift_m": 0.0142,
+    "min_foot_z": 0.023,
+    "joints": 12,
+    "payload": "scout_360",
+    "mass_kg": 16.619,
+    "worst_joint": "FR_calf_joint",
+    "worst_joint_error_deg": 0.49,
+    "ok": true
+   },
+   {
+    "namespace": "go2_02",
+    "base_z_start": 0.3473,
+    "base_z_end": 0.3186,
+    "tilt_deg": 1.17,
+    "xy_drift_m": 0.0141,
+    "min_foot_z": 0.023,
+    "joints": 20,
+    "payload": "manipulator_d1",
+    "mass_kg": 15.9,
+    "worst_joint": "FR_calf_joint",
+    "worst_joint_error_deg": 0.48,
+    "ok": true
+   },
+   {
+    "namespace": "go2_03",
+    "base_z_start": 0.3473,
+    "base_z_end": 0.3186,
+    "tilt_deg": 1.17,
+    "xy_drift_m": 0.0143,
+    "min_foot_z": 0.023,
+    "joints": 12,
+    "payload": "carrier_tote",
+    "mass_kg": 15.669,
+    "worst_joint": "FR_calf_joint",
+    "worst_joint_error_deg": 0.49,
+    "ok": true
+   },
+   {
+    "namespace": "g1_01",
+    "base_z_start": 0.795,
+    "base_z_end": 0.795,
+    "tilt_deg": 0.0,
+    "xy_drift_m": 0.0,
+    "min_foot_z": 0.0381,
+    "joints": 43,
+    "payload": null,
+    "mass_kg": 34.021,
+    "worst_joint": "right_hand_thumb_1_joint",
+    "worst_joint_error_deg": 0.23,
+    "ok": true
+   }
+  ],
+  "ok": true
+ },
+ "renders": {
+  "overhead": "/workspaces/supermarket/docs/media/renders/overhead.png",
+  "robot_eye_aisle2": "/workspaces/supermarket/docs/media/renders/robot_eye_aisle2.png",
+  "fleet_cinematic": "/workspaces/supermarket/docs/media/renders/fleet_cinematic.png",
+  "human_eye_cinematic": "/workspaces/supermarket/docs/media/renders/human_eye_cinematic.png",
+  "closeup_go2_01": "/workspaces/supermarket/docs/media/renders/closeup_go2_01.png",
+  "closeup_go2_02": "/workspaces/supermarket/docs/media/renders/closeup_go2_02.png",
+  "closeup_go2_03": "/workspaces/supermarket/docs/media/renders/closeup_go2_03.png",
+  "closeup_g1_01": "/workspaces/supermarket/docs/media/renders/closeup_g1_01.png",
+  "cctv_cam01": "/workspaces/supermarket/docs/media/renders/cctv_cam01.png",
+  "cctv_cam02": "/workspaces/supermarket/docs/media/renders/cctv_cam02.png",
+  "cctv_cam03": "/workspaces/supermarket/docs/media/renders/cctv_cam03.png",
+  "cctv_cam04": "/workspaces/supermarket/docs/media/renders/cctv_cam04.png",
+  "cctv_cam05": "/workspaces/supermarket/docs/media/renders/cctv_cam05.png",
+  "cctv_cam06": "/workspaces/supermarket/docs/media/renders/cctv_cam06.png",
+  "cctv_cam07": "/workspaces/supermarket/docs/media/renders/cctv_cam07.png",
+  "cctv_cam08": "/workspaces/supermarket/docs/media/renders/cctv_cam08.png",
+  "cctv_grid": "/workspaces/supermarket/docs/media/renders/cctv_grid.png"
+ },
+ "semantics": {
+  "camera": "cam04",
+  "classes": {
+   "wall": 0.2572,
+   "ceiling": 0.209,
+   "shelf": 0.1302,
+   "floor": 0.127,
+   "bkf-cerl-oat": 0.0395,
+   "bkf-cerl-cho": 0.0389,
+   "light_fixture": 0.036,
+   "bev-orng-2l": 0.0285,
+   "snk-crck-200": 0.0244,
+   "bev-tea-500": 0.0196,
+   "bev-watr-1l": 0.0165,
+   "sign": 0.0129,
+   "bev-juic-1l": 0.0127,
+   "bev-cola-355": 0.0101,
+   "bev-lime-355": 0.0095,
+   "BACKGROUND": 0.0066,
+   "price_tag": 0.0052,
+   "pan-past-500": 0.0043,
+   "checkout": 0.0034,
+   "pan-bean-400": 0.0028,
+   "pan-corn-300": 0.0017,
+   "hou-detr-2l": 0.0014,
+   "unitree_g1": 0.0006,
+   "hou-dish-500": 0.0006,
+   "cctv_camera": 0.0004,
+   "hou-towl-2r": 0.0004,
+   "hou-tiss-box": 0.0003,
+   "hou-spng-3p": 0.0002,
+   "unitree_go2": 0.0001
+  },
+  "skus_visible": [
+   "BEV-COLA-355",
+   "BEV-JUIC-1L",
+   "BEV-LIME-355",
+   "BEV-ORNG-2L",
+   "BEV-TEA-500",
+   "BEV-WATR-1L",
+   "BKF-CERL-CHO",
+   "BKF-CERL-OAT",
+   "HOU-DETR-2L",
+   "HOU-DISH-500",
+   "HOU-SPNG-3P",
+   "HOU-TISS-BOX",
+   "HOU-TOWL-2R",
+   "PAN-BEAN-400",
+   "PAN-CORN-300",
+   "PAN-PAST-500",
+   "SNK-CRCK-200"
+  ],
+  "image": "/workspaces/supermarket/docs/media/renders/semantic_cam04.png"
+ },
+ "physics": {
+  "raycasts": null,
+  "probes": [
+   {
+    "name": "quadruped_into_left_shelf",
+    "start": [
+     10.0,
+     -4.41,
+     0.25
+    ],
+    "end": [
+     10.0,
+     -3.58,
+     0.2
+    ],
+    "surface": -3.41,
+    "penetration_m": -0.015,
+    "ok": true
+   },
+   {
+    "name": "low_base_into_right_shelf",
+    "start": [
+     13.0,
+     -4.41,
+     0.07
+    ],
+    "end": [
+     13.0,
+     -5.145,
+     0.06
+    ],
+    "surface": -5.41,
+    "penetration_m": -0.015,
+    "ok": true
+   },
+   {
+    "name": "quadruped_into_endcap",
+    "start": [
+     5.285,
+     -2.94,
+     0.25
+    ],
+    "end": [
+     6.12,
+     -2.94,
+     0.2
+    ],
+    "surface": 6.485,
+    "penetration_m": -0.015,
+    "ok": true
+   }
+  ],
+  "raycasts_passed": "148/148",
+  "failures": [],
+  "ok": true
+ }
+}

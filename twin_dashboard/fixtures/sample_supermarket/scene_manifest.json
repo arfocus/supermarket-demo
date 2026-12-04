@@ -1,0 +1,986 @@
+{
+  "scene_id": "supermarket_sample",
+  "units": "m",
+  "frame_id": "map",
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max": [
+      26.0,
+      18.0,
+      4.0
+    ]
+  },
+  "walls": [
+    {
+      "id": "wall_south",
+      "start": [
+        0,
+        0
+      ],
+      "end": [
+        26.0,
+        0
+      ],
+      "height": 4.0
+    },
+    {
+      "id": "wall_east",
+      "start": [
+        26.0,
+        0
+      ],
+      "end": [
+        26.0,
+        18.0
+      ],
+      "height": 4.0
+    },
+    {
+      "id": "wall_north",
+      "start": [
+        26.0,
+        18.0
+      ],
+      "end": [
+        0,
+        18.0
+      ],
+      "height": 4.0
+    },
+    {
+      "id": "wall_west_a",
+      "start": [
+        0,
+        18.0
+      ],
+      "end": [
+        0,
+        4.5
+      ],
+      "height": 4.0
+    },
+    {
+      "id": "wall_west_b",
+      "start": [
+        0,
+        1.5
+      ],
+      "end": [
+        0,
+        0
+      ],
+      "height": 4.0
+    }
+  ],
+  "aisles": [
+    {
+      "id": "A1",
+      "category": "Produce & Bakery",
+      "polygon": [
+        [
+          8.0,
+          2.75
+        ],
+        [
+          18.0,
+          2.75
+        ],
+        [
+          18.0,
+          5.5
+        ],
+        [
+          8.0,
+          5.5
+        ]
+      ]
+    },
+    {
+      "id": "A2",
+      "category": "Beverages & Snacks",
+      "polygon": [
+        [
+          8.0,
+          6.5
+        ],
+        [
+          18.0,
+          6.5
+        ],
+        [
+          18.0,
+          9.0
+        ],
+        [
+          8.0,
+          9.0
+        ]
+      ]
+    },
+    {
+      "id": "A3",
+      "category": "Pantry & Canned",
+      "polygon": [
+        [
+          8.0,
+          10.0
+        ],
+        [
+          18.0,
+          10.0
+        ],
+        [
+          18.0,
+          12.5
+        ],
+        [
+          8.0,
+          12.5
+        ]
+      ]
+    },
+    {
+      "id": "A4",
+      "category": "Household & Care",
+      "polygon": [
+        [
+          8.0,
+          13.5
+        ],
+        [
+          18.0,
+          13.5
+        ],
+        [
+          18.0,
+          16.25
+        ],
+        [
+          8.0,
+          16.25
+        ]
+      ]
+    }
+  ],
+  "shelves": [
+    {
+      "id": "A1-N1",
+      "aisle_id": "A1",
+      "pose": {
+        "position": [
+          9.25,
+          2.5,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A1-N2",
+      "aisle_id": "A1",
+      "pose": {
+        "position": [
+          11.75,
+          2.5,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A1-N3",
+      "aisle_id": "A1",
+      "pose": {
+        "position": [
+          14.25,
+          2.5,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A1-N4",
+      "aisle_id": "A1",
+      "pose": {
+        "position": [
+          16.75,
+          2.5,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A2-N1",
+      "aisle_id": "A2",
+      "pose": {
+        "position": [
+          9.25,
+          6.25,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A2-N2",
+      "aisle_id": "A2",
+      "pose": {
+        "position": [
+          11.75,
+          6.25,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A2-N3",
+      "aisle_id": "A2",
+      "pose": {
+        "position": [
+          14.25,
+          6.25,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A2-N4",
+      "aisle_id": "A2",
+      "pose": {
+        "position": [
+          16.75,
+          6.25,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A1-S1",
+      "aisle_id": "A1",
+      "pose": {
+        "position": [
+          9.25,
+          5.75,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A1-S2",
+      "aisle_id": "A1",
+      "pose": {
+        "position": [
+          11.75,
+          5.75,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A1-S3",
+      "aisle_id": "A1",
+      "pose": {
+        "position": [
+          14.25,
+          5.75,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A1-S4",
+      "aisle_id": "A1",
+      "pose": {
+        "position": [
+          16.75,
+          5.75,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A3-N1",
+      "aisle_id": "A3",
+      "pose": {
+        "position": [
+          9.25,
+          9.75,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A3-N2",
+      "aisle_id": "A3",
+      "pose": {
+        "position": [
+          11.75,
+          9.75,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A3-N3",
+      "aisle_id": "A3",
+      "pose": {
+        "position": [
+          14.25,
+          9.75,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A3-N4",
+      "aisle_id": "A3",
+      "pose": {
+        "position": [
+          16.75,
+          9.75,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A2-S1",
+      "aisle_id": "A2",
+      "pose": {
+        "position": [
+          9.25,
+          9.25,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A2-S2",
+      "aisle_id": "A2",
+      "pose": {
+        "position": [
+          11.75,
+          9.25,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A2-S3",
+      "aisle_id": "A2",
+      "pose": {
+        "position": [
+          14.25,
+          9.25,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A2-S4",
+      "aisle_id": "A2",
+      "pose": {
+        "position": [
+          16.75,
+          9.25,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A4-N1",
+      "aisle_id": "A4",
+      "pose": {
+        "position": [
+          9.25,
+          13.25,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A4-N2",
+      "aisle_id": "A4",
+      "pose": {
+        "position": [
+          11.75,
+          13.25,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A4-N3",
+      "aisle_id": "A4",
+      "pose": {
+        "position": [
+          14.25,
+          13.25,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A4-N4",
+      "aisle_id": "A4",
+      "pose": {
+        "position": [
+          16.75,
+          13.25,
+          0.0
+        ],
+        "yaw": 1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A3-S1",
+      "aisle_id": "A3",
+      "pose": {
+        "position": [
+          9.25,
+          12.75,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A3-S2",
+      "aisle_id": "A3",
+      "pose": {
+        "position": [
+          11.75,
+          12.75,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A3-S3",
+      "aisle_id": "A3",
+      "pose": {
+        "position": [
+          14.25,
+          12.75,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A3-S4",
+      "aisle_id": "A3",
+      "pose": {
+        "position": [
+          16.75,
+          12.75,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A4-S1",
+      "aisle_id": "A4",
+      "pose": {
+        "position": [
+          9.25,
+          16.5,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A4-S2",
+      "aisle_id": "A4",
+      "pose": {
+        "position": [
+          11.75,
+          16.5,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A4-S3",
+      "aisle_id": "A4",
+      "pose": {
+        "position": [
+          14.25,
+          16.5,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    },
+    {
+      "id": "A4-S4",
+      "aisle_id": "A4",
+      "pose": {
+        "position": [
+          16.75,
+          16.5,
+          0.0
+        ],
+        "yaw": -1.570796
+      },
+      "size": [
+        2.45,
+        0.5,
+        1.8
+      ],
+      "levels": 4,
+      "slots_per_level": 6
+    }
+  ],
+  "cameras": [
+    {
+      "id": "cam_entrance",
+      "name": "Entrance",
+      "pose": {
+        "position": [
+          1.0,
+          1.0,
+          3.6
+        ],
+        "quat_xyzw": [
+          -0.071937,
+          0.205075,
+          0.323096,
+          0.921075
+        ]
+      },
+      "hfov_deg": 90.0,
+      "width": 1280,
+      "height": 720,
+      "image_topic": "/store/cctv/cam_entrance/image_raw",
+      "camera_info_topic": "/store/cctv/cam_entrance/camera_info"
+    },
+    {
+      "id": "cam_checkout",
+      "name": "Checkout",
+      "pose": {
+        "position": [
+          1.0,
+          17.0,
+          3.6
+        ],
+        "quat_xyzw": [
+          0.076261,
+          0.184111,
+          -0.375008,
+          0.905349
+        ]
+      },
+      "hfov_deg": 90.0,
+      "width": 1280,
+      "height": 720,
+      "image_topic": "/store/cctv/cam_checkout/image_raw",
+      "camera_info_topic": "/store/cctv/cam_checkout/camera_info"
+    },
+    {
+      "id": "cam_a1",
+      "name": "Aisle 1",
+      "pose": {
+        "position": [
+          6.5,
+          4.25,
+          3.6
+        ],
+        "quat_xyzw": [
+          -0.0,
+          0.152344,
+          0.0,
+          0.988328
+        ]
+      },
+      "hfov_deg": 70.0,
+      "width": 1280,
+      "height": 720,
+      "image_topic": "/store/cctv/cam_a1/image_raw",
+      "camera_info_topic": "/store/cctv/cam_a1/camera_info"
+    },
+    {
+      "id": "cam_a2",
+      "name": "Aisle 2",
+      "pose": {
+        "position": [
+          19.5,
+          7.75,
+          3.6
+        ],
+        "quat_xyzw": [
+          -0.152344,
+          0.0,
+          0.988328,
+          0.0
+        ]
+      },
+      "hfov_deg": 70.0,
+      "width": 1280,
+      "height": 720,
+      "image_topic": "/store/cctv/cam_a2/image_raw",
+      "camera_info_topic": "/store/cctv/cam_a2/camera_info"
+    },
+    {
+      "id": "cam_a3",
+      "name": "Aisle 3",
+      "pose": {
+        "position": [
+          6.5,
+          11.25,
+          3.6
+        ],
+        "quat_xyzw": [
+          -0.0,
+          0.152344,
+          0.0,
+          0.988328
+        ]
+      },
+      "hfov_deg": 70.0,
+      "width": 1280,
+      "height": 720,
+      "image_topic": "/store/cctv/cam_a3/image_raw",
+      "camera_info_topic": "/store/cctv/cam_a3/camera_info"
+    },
+    {
+      "id": "cam_a4",
+      "name": "Aisle 4",
+      "pose": {
+        "position": [
+          19.5,
+          14.75,
+          3.6
+        ],
+        "quat_xyzw": [
+          -0.152344,
+          0.0,
+          0.988328,
+          0.0
+        ]
+      },
+      "hfov_deg": 70.0,
+      "width": 1280,
+      "height": 720,
+      "image_topic": "/store/cctv/cam_a4/image_raw",
+      "camera_info_topic": "/store/cctv/cam_a4/camera_info"
+    },
+    {
+      "id": "cam_backroom",
+      "name": "Back Wall",
+      "pose": {
+        "position": [
+          25.0,
+          1.0,
+          3.6
+        ],
+        "quat_xyzw": [
+          -0.134114,
+          0.074333,
+          0.864299,
+          0.479036
+        ]
+      },
+      "hfov_deg": 90.0,
+      "width": 1280,
+      "height": 720,
+      "image_topic": "/store/cctv/cam_backroom/image_raw",
+      "camera_info_topic": "/store/cctv/cam_backroom/camera_info"
+    },
+    {
+      "id": "cam_overview",
+      "name": "Store Overview",
+      "pose": {
+        "position": [
+          25.0,
+          17.0,
+          3.6
+        ],
+        "quat_xyzw": [
+          0.097782,
+          0.034905,
+          -0.936706,
+          0.33437
+        ]
+      },
+      "hfov_deg": 90.0,
+      "width": 1280,
+      "height": 720,
+      "image_topic": "/store/cctv/cam_overview/image_raw",
+      "camera_info_topic": "/store/cctv/cam_overview/camera_info"
+    }
+  ],
+  "spawn_points": [
+    {
+      "id": "dock_1",
+      "position": [
+        3.0,
+        8.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "dock_2",
+      "position": [
+        3.0,
+        10.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "dock_3",
+      "position": [
+        22.0,
+        9.0,
+        0.0
+      ],
+      "yaw": 3.141592653589793
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+websockets>=13
+mcap>=1.2
+mcap-ros2-support>=0.5
+numpy
+scipy
+pillow
+pyyaml
+mss

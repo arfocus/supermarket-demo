@@ -1,0 +1,60 @@
+#usda 1.0
+(
+    defaultPrim = "Tag"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Tag" (
+    kind = "component"
+)
+{
+    def Scope "Looks"
+    {
+        def Material "Face"
+        {
+            token outputs:surface.connect = </Tag/Looks/Face/Surface.outputs:surface>
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor.connect = </Tag/Looks/Face/Tex.outputs:rgb>
+                float inputs:roughness = 0.6
+                float inputs:metallic = 0
+                token outputs:surface
+            }
+            def Shader "Tex"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @../textures/tags/BKF-SUGR-YCB.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </Tag/Looks/Face/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "clamp"
+                float3 outputs:rgb
+            }
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+        }
+    }
+    def Mesh "face" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        float3[] extent = [(-0.0015, -0.0375, -0.017), (0.0015, 0.0375, 0.017)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+        normal3f[] normals = [(1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1)] (
+            interpolation = "vertex"
+        )
+        point3f[] points = [(0.0015, -0.0375, -0.017), (0.0015, 0.0375, -0.017), (0.0015, 0.0375, 0.017), (0.0015, -0.0375, 0.017), (-0.0015, 0.0375, -0.017), (-0.0015, -0.0375, -0.017), (-0.0015, -0.0375, 0.017), (-0.0015, 0.0375, 0.017), (0.0015, 0.0375, -0.017), (-0.0015, 0.0375, -0.017), (-0.0015, 0.0375, 0.017), (0.0015, 0.0375, 0.017), (-0.0015, -0.0375, -0.017), (0.0015, -0.0375, -0.017), (0.0015, -0.0375, 0.017), (-0.0015, -0.0375, 0.017), (0.0015, -0.0375, 0.017), (0.0015, 0.0375, 0.017), (-0.0015, 0.0375, 0.017), (-0.0015, -0.0375, 0.017), (-0.0015, -0.0375, -0.017), (-0.0015, 0.0375, -0.017), (0.0015, 0.0375, -0.017), (0.0015, -0.0375, -0.017)]
+        texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99), (0.01, 0.99)] (
+            interpolation = "vertex"
+        )
+        uniform token subdivisionScheme = "none"
+        rel material:binding = </Tag/Looks/Face>
+    }
+}

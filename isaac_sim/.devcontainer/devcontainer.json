@@ -1,0 +1,63 @@
+{
+  "name": "Isaac Sim 5.1 Base · WebRTC + remote scripting (GPU)",
+  "build": {
+    "context": "..",
+    "dockerfile": "Dockerfile"
+  },
+
+  "runArgs": [
+    "--gpus=all",
+    "--ipc=host",
+    "--network=host",
+    "--entrypoint="
+  ],
+
+  "containerEnv": {
+    "PRIVACY_CONSENT": "Y",
+    "ACCEPT_EULA": "Y",
+    "OMNI_KIT_ACCEPT_EULA": "YES",
+    "ISAAC_SIM_PATH": "/isaac-sim",
+    "ISAAC_SIM_EXE": "/isaac-sim/isaac-sim.sh",
+    "DISPLAY": "${localEnv:DISPLAY}",
+    "XAUTHORITY": "/isaac-sim/.Xauthority",
+    "__GLX_VENDOR_LIBRARY_NAME": "nvidia"
+  },
+
+  "mounts": [
+    "source=${localEnv:HOME}/.Xauthority,target=/isaac-sim/.Xauthority,type=bind,consistency=cached",
+    "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind,consistency=cached",
+    "source=supermarket-cache-kit,target=/isaac-sim/kit/cache,type=volume",
+    "source=supermarket-cache-ov,target=/isaac-sim/.cache/ov,type=volume",
+    "source=supermarket-cache-assets,target=/isaac-sim/.nvidia-omniverse,type=volume"
+  ],
+
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/${localWorkspaceFolderBasename},type=bind,consistency=cached",
+
+  "forwardPorts": [49100, 47998, 8226, 5556],
+  "portsAttributes": {
+    "49100": { "label": "Isaac Sim WebRTC signaling (TCP)", "onAutoForward": "notify" },
+    "47998": { "label": "Isaac Sim WebRTC media (UDP)", "protocol": "udp", "onAutoForward": "notify" },
+    "8226": { "label": "Isaac Sim remote scripting (VS Code socket)", "onAutoForward": "silent" },
+    "5556": { "label": "WebRTC frontend (Vite)", "onAutoForward": "notify" }
+  },
+
+  "remoteUser": "isaac-sim",
+  "updateRemoteUserUID": false,
+  "overrideCommand": true,
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "Toni-SM.embedded-vscode-for-nvidia-omniverse",
+        "NVIDIA.isaacsim-vscode-edition"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "python.defaultInterpreterPath": "/isaac-sim/python.sh"
+      }
+    }
+  }
+}

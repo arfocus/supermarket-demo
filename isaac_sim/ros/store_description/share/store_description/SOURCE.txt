@@ -1,0 +1,10 @@
+A ROS 2 package laid out as an install space (share/ament_index and
+share/store_description), so the Foxglove bridge can resolve
+package://store_description/... and send these files to its clients.
+
+meshes/go2/*.dae and urdf_source/go2_description.urdf: Unitree Robotics'
+go2_description from https://github.com/unitreerobotics/unitree_ros,
+commit a3b70cae6fd4a82c0e1ece633d5c6f97e88c9d76 (robots/go2_description,
+meshes/ and urdf/), unmodified. BSD-3-Clause, Copyright (c) 2016-2022
+HangZhou YuShu TECHNOLOGY CO.,LTD. ("Unitree Robotics"); the licence text is
+urdf_source/LICENSE. sim/store/description.py adapts the URDF at run time.

@@ -1,0 +1,87 @@
+# Robot models the store can spawn. store.yaml's `robots` list picks a model
+# by name; everything model-specific lives here.
+#
+#   asset          path under the Isaac Sim asset root (Isaac/Robots/...), referenced, not copied
+#   kind           quadruped | humanoid, reported in scene_manifest.json
+#   base_link      the asset's body prim whose pose is <namespace>/base_link
+#   fixed_base     true anchors base_link to the world with a fixed joint and turns
+#                  the model's locomotion off
+#   spawn_height   height of base_link's origin above the floor at spawn, metres
+#   standing_pose  joint name -> position in radians, used both as the initial
+#                  joint state and as the joint drives' target; joints not listed
+#                  start and are held at 0
+#   feet           link names whose height above the floor the standing check reports
+#   imu            optional body IMU: frame name and position in the base link frame,
+#                  published as sensor_msgs/Imu on /<ns>/imu from the simulation state
+#   payload_mount  true if store.yaml may give this model a payload from payloads.yaml
+#   description    optional URDF for /<ns>/robot_description (sim/store/description.py):
+#                  the URDF path relative to the project, and where its meshes are
+#                  served from (package name and directory inside it)
+#   locomotion     optional walking policy on /<ns>/cmd_vel (sim/store/locomotion.py),
+#                  policy and env.yaml paths relative to the project. cmd_timeout (s)
+#                  zeroes a stale command; commands are clipped to max_linear / max_turn
+#                  and raised to min_linear / min_turn, the edge of the gait's deadband
+
+models:
+  unitree_go2:
+    kind: quadruped
+    asset: /Isaac/Robots/Unitree/Go2/go2.usd
+    base_link: base
+    fixed_base: false
+    # Standing height of the base for this pose is about 0.33 m (thigh and calf
+    # 0.213 m each, foot sphere 0.023 m); it is spawned 2 cm higher and settles.
+    spawn_height: 0.35
+    standing_pose:
+      FL_hip_joint: 0.1
+      FR_hip_joint: -0.1
+      RL_hip_joint: 0.1
+      RR_hip_joint: -0.1
+      FL_thigh_joint: 0.8
+      FR_thigh_joint: 0.8
+      RL_thigh_joint: 1.0
+      RR_thigh_joint: 1.0
+      FL_calf_joint: -1.5
+      FR_calf_joint: -1.5
+      RL_calf_joint: -1.5
+      RR_calf_joint: -1.5
+    feet: [FL_foot, FR_foot, RL_foot, RR_foot]
+    imu: {frame: imu_link, position: [0.0, 0.0, 0.0], hz: 50}
+    payload_mount: true
+    description:
+      urdf: ros/store_description/share/store_description/urdf_source/go2_description.urdf
+      mesh_package: store_description
+      mesh_dir: meshes/go2
+    locomotion:
+      policy: policy/go2_flat_terrain/policy.pt
+      env: policy/go2_flat_terrain/env.yaml
+      cmd_timeout: 0.5
+      min_linear: 0.15
+      min_turn: 0.4
+      max_linear: 1.0
+      max_turn: 1.5
+
+  unitree_g1:
+    kind: humanoid
+    # 29-DoF G1 rev 1.0 with Dex3 three-finger hands (43 joints).
+    asset: /Isaac/Robots/Unitree/G1/g1.usd
+    base_link: pelvis
+    # true: the pelvis is bolted to the world, so the G1 stands without a controller.
+    fixed_base: true
+    # Pelvis height above the floor at spawn; the fixed joint holds it there.
+    spawn_height: 0.80
+    # Authored as joint state and drive targets, so the stage shows this pose
+    # when opened anywhere.
+    standing_pose:
+      left_hip_pitch_joint: -0.1
+      right_hip_pitch_joint: -0.1
+      left_knee_joint: 0.3
+      right_knee_joint: 0.3
+      left_ankle_pitch_joint: -0.2
+      right_ankle_pitch_joint: -0.2
+      left_shoulder_pitch_joint: 0.2
+      right_shoulder_pitch_joint: 0.2
+      left_shoulder_roll_joint: 0.2
+      right_shoulder_roll_joint: -0.2
+      left_elbow_joint: 1.0
+      right_elbow_joint: 1.0
+    feet: [left_ankle_roll_link, right_ankle_roll_link]
