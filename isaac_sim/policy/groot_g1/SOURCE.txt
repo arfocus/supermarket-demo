@@ -1,0 +1,22 @@
+NVIDIA GR00T-WholeBodyControl decoupled whole-body-control policies for the
+Unitree G1 (29 DoF, Dex3-1 hands): Balance (standing) and Walk (velocity
+command), lower body only (12 leg + 3 waist joints).
+
+Source: https://github.com/NVlabs/GR00T-WholeBodyControl at commit
+45c03facbf848e0c743091b7d9c17952096ff908,
+decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-{Balance,Walk}.onnx
+  Balance.onnx sha256 f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18
+  Walk.onnx    sha256 7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407
+
+balance.npz and walk.npz hold the same weights, read out of the ONNX
+initializers unchanged (names estimator.N.* and actor.N.*). The NumPy network
+in sim/store/g1_loco/groot_policy.py reproduces onnxruntime's output to within 1e-5.
+
+g1_gear_wbc.yaml is the policy's runtime config from the same commit
+(decoupled_wbc/control/main/teleop/configs/g1_gear_wbc.yaml): PD gains, default
+leg and waist angles, observation scales, action scale, 500 Hz simulation step
+and control decimation 10 (policy at 50 Hz).
+
+Licences: the weights are under the NVIDIA Open Model License (copied here as
+"NVIDIA Open Model License"); the config file is from the repository's source
+code, under the Apache License 2.0.

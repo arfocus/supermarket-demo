@@ -156,15 +156,18 @@ class Robots:
             art.initialize()
             self.items.append((r, layout.cfg["models"][r["model"]], art))
         self.targets = {r["namespace"]: _targets(layout, r) for r, _, _ in self.items}
+        from .g1_loco.walker import G1Walker
         from .locomotion import Go2Walker
 
-        # Every model with a locomotion block walks with the Go2 walker. An anchored
-        # robot (fixed_base) never runs a policy, and its cmd_vel stays unsubscribed.
+        # A locomotion block without a type runs the Go2 walker. An anchored robot
+        # (fixed_base) never runs a policy, and its cmd_vel stays unsubscribed.
+        walker_types = {"groot_g1": G1Walker}
         self.walkers = {}
         for r, m, a in self.items:
             if not m.get("locomotion") or m["fixed_base"]:
                 continue
-            self.walkers[r["namespace"]] = Go2Walker(r, m, a, layout.cfg["project_dir"])
+            cls = walker_types.get(m["locomotion"].get("type"), Go2Walker)
+            self.walkers[r["namespace"]] = cls(r, m, a, layout.cfg["project_dir"])
         # Total mass from the composed stage: robot links plus payload links.
         self.mass = {r["namespace"]: sum(float(UsdPhysics.MassAPI(p).GetMassAttr().Get() or 0.0)
                                          for p in Usd.PrimRange(stage.GetPrimAtPath(r["prim_path"]))

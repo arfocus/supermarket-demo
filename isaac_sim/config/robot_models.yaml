@@ -17,10 +17,12 @@
 #   description    optional URDF for /<ns>/robot_description (sim/store/description.py):
 #                  the URDF path relative to the project, and where its meshes are
 #                  served from (package name and directory inside it)
-#   locomotion     optional walking policy on /<ns>/cmd_vel (sim/store/locomotion.py),
-#                  policy and env.yaml paths relative to the project. cmd_timeout (s)
-#                  zeroes a stale command; commands are clipped to max_linear / max_turn
-#                  and raised to min_linear / min_turn, the edge of the gait's deadband
+#   locomotion     optional walking policy on /<ns>/cmd_vel. Without a type: the Go2
+#                  policy (sim/store/locomotion.py), policy and env.yaml paths relative
+#                  to the project. type groot_g1: the G1 GR00T policies
+#                  (sim/store/g1_loco/), from policy_dir. cmd_timeout (s) zeroes a
+#                  stale command; commands are clipped to max_linear / max_turn and
+#                  raised to min_linear / min_turn, the edge of the gait's deadband
 
 models:
   unitree_go2:
@@ -65,12 +67,15 @@ models:
     # 29-DoF G1 rev 1.0 with Dex3 three-finger hands (43 joints).
     asset: /Isaac/Robots/Unitree/G1/g1.usd
     base_link: pelvis
-    # true: the pelvis is bolted to the world, so the G1 stands without a controller.
-    fixed_base: true
-    # Pelvis height above the floor at spawn; the fixed joint holds it there.
+    # false: the pelvis is free and the GR00T policy (locomotion) walks it on
+    # /<ns>/cmd_vel. true bolts the pelvis to the world and turns walking off.
+    fixed_base: false
+    # Pelvis height with the legs at the policy's default pose. The Walk policy
+    # holds the landing for the first locomotion.start_walk_s seconds.
     spawn_height: 0.80
-    # Authored as joint state and drive targets, so the stage shows this pose
-    # when opened anywhere.
+    # The policy's default legs, plus the held arm pose (same arm values as
+    # locomotion.upper_body_pose). Authored as joint state and drive targets,
+    # so the stage also shows this pose without the controller.
     standing_pose:
       left_hip_pitch_joint: -0.1
       right_hip_pitch_joint: -0.1
@@ -85,3 +90,31 @@ models:
       left_elbow_joint: 1.0
       right_elbow_joint: 1.0
     feet: [left_ankle_roll_link, right_ankle_roll_link]
+    # GR00T whole-body-control Balance and Walk policies (sim/store/g1_loco/).
+    locomotion:
+      type: groot_g1
+      policy_dir: policy/groot_g1
+      # Seconds without a /<ns>/cmd_vel message before the command drops to zero.
+      cmd_timeout: 0.5
+      # Smaller nonzero commands are raised to these (m/s, rad/s).
+      min_linear: 0.15
+      min_turn: 0.3
+      # Command limits: forward, sideways (m/s), turn (rad/s).
+      max_linear: 0.6
+      max_lateral: 0.3
+      max_turn: 0.8
+      # Seconds of zero command before the Balance policy takes over from Walk.
+      stand_after: 0.3
+      # Seconds after reset that Walk holds the robot while it lands.
+      start_walk_s: 2.0
+      # Scale on the turn command, so the measured turn rate matches the command.
+      turn_gain: 1.6
+      # Pelvis height the policy is asked to keep (m).
+      base_height: 0.74
+      upper_body_pose:
+        left_shoulder_pitch_joint: 0.2
+        right_shoulder_pitch_joint: 0.2
+        left_shoulder_roll_joint: 0.2
+        right_shoulder_roll_joint: -0.2
+        left_elbow_joint: 1.0
+        right_elbow_joint: 1.0
