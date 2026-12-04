@@ -18,9 +18,9 @@ video is made from simulation and screen capture only.
 
 ## A look at the demo
 
-**The fleet console**: the three.js twin of the store with live robot state, a stock heatmap, fleet and alerts panels, and the CCTV feeds.
+**The fleet console**, connected live to the simulation: the three.js twin of the store with the robots where Isaac Sim has them, the stock heatmap, the fleet and alerts panels, and the eight CCTV feeds streamed from Isaac Sim.
 
-![Fleet console with the 3D twin](evidence/dashboard/robot_models_operations.png)
+![Fleet console with the 3D twin and live Isaac Sim CCTV](evidence/dashboard/live_operations.png)
 
 **The CCTV wall**: the eight store cameras, streamed live from Isaac Sim into the dashboard.
 
