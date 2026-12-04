@@ -28,3 +28,11 @@ video/out/
 # Twin dashboard: Unitree D1-T arm meshes. Their licence is unresolved
 # (tracked in RD-19), so they stay out of this public repository.
 twin_dashboard/web/public/robots/unitree_d1/
+
+# Videos and photos are kept in the project's Google Drive evidence folder,
+# never in git. Evidence notes and PRs link to them there.
+*.mp4
+*.mov
+*.webm
+*.jpg
+*.jpeg
