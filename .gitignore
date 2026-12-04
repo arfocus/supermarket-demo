@@ -1,0 +1,30 @@
+# Machine-local settings: sim host address and secrets
+scripts/sim.env
+.env
+.run/
+
+# Python and Node
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+
+# Isaac Sim: large or regenerated files that stay on the sim host
+isaac_sim/recordings/
+isaac_sim/usd/vendor/
+isaac_sim/sim/logs/
+*.etli
+
+# Video pipeline: intermediate frames, recordings and rendered episodes
+video/work/
+video/out/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Twin dashboard: Unitree D1-T arm meshes. Their licence is unresolved
+# (tracked in RD-19), so they stay out of this public repository.
+twin_dashboard/web/public/robots/unitree_d1/
