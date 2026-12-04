@@ -29,6 +29,7 @@ Measured on an RTX 5070 Ti host, Isaac Sim 5.1, seed 7:
 | Stock | 4,169 facings, 11,746 units of 17 SKUs, 136 empty facings, 243 low; 1,584 shelf tags (invented brands only; `products.use_ycb: true` adds 10 YCB SKUs) |
 | Robots | after 10 s of simulation every robot is standing (table under Robots) |
 | Walking | the three Go2s walk 5 m on a 0.5 m/s command at 97-105 % of it and turn on the spot at 70-72 % (table under Robots); simulation at 1.05x real time with 200 Hz physics |
+| Navigation | Nav2 on `go2_01`: 7 goals sent through the bridge, all succeeded, 0.07-0.22 m from the goal, no recoveries |
 | Build | stage written in 10 s (28 s with fresh textures); whole build + render + checks about 40 s warm |
 | Stage | 19,780 prims, 14,156 of them instances; opens standalone and composes when referenced into another stage |
 | Layout check (`scripts/check_layout.py`) | PASS for seeds 1, 2, 3, 7, 42: aisle and promenade widths, every unit on its board and under the next, no overlaps, spawn points clear |
@@ -88,11 +89,16 @@ opens the existing stage instead of regenerating it.
 ## Run it
 
 ```bash
-docker compose build isaac-sim && docker compose --profile relay build   # once
+docker compose build isaac-sim && docker compose --profile relay --profile nav build   # once
 docker compose up -d isaac-sim                              # builds the stage, then serves it
-docker compose --profile relay up -d cctv-relay             # bridge for other hosts
-docker compose --profile relay down                         # stops everything
+docker compose --profile relay --profile nav up -d cctv-relay slam nav2   # bridge, RTAB-Map, Nav2 for go2_01
+docker compose --profile explore up -d explore              # optional: explore the store on its own
+docker compose --profile relay --profile nav --profile explore down   # stops everything
 ```
+
+Nav2 waits for `/clock` to advance before it starts, and relaunches itself if
+its lifecycle bring-up stalls (it did once under load); `docker logs
+supermarket-nav2-1 | grep "\[nav\]"` shows when it is active.
 
 That starts Isaac Sim headless with
 
@@ -116,11 +122,20 @@ republishers (`.../image_raw/compressed`) and a foxglove_bridge WebSocket on
 port 8790: the way to get the cameras to another machine, especially over
 Wi-Fi. Measured rates are in CONTRACT.md.
 
-### Driving a robot
+### Sending a goal
 
 From Foxglove (desktop or web app): open a connection to
-`ws://<sim host>:8790` (Foxglove WebSocket). A Teleop panel on
-`/go2_01/cmd_vel` drives any Go2 directly.
+`ws://<sim host>:8790` (Foxglove WebSocket). In a 3D panel set the display
+frame to `map`, add `/go2_01/map`, `/go2_01/global_costmap/costmap`,
+`/go2_01/local_costmap/costmap`, `/go2_01/plan`, `/go2_01/received_global_plan`,
+`/go2_01/lidar/points` and `/go2_01/robot_description` (the Go2 model, drawn
+on the live TF). Then use the panel's "Publish pose" tool with its topic set to
+`/go2_01/goal_pose`, and click-drag on the floor: the robot walks there. A
+Teleop panel on `/go2_01/cmd_vel` drives any Go2 directly.
+
+From a script: publish `geometry_msgs/msg/PoseStamped` (frame `map`) on
+`/go2_01/goal_pose`, through the bridge as a client publication or on DDS
+(domain 78). The dashboard sends its go-to commands exactly that way.
 
 To look at the scene without the launcher, open `usd/supermarket.usd` in any
 Isaac Sim 5.1 and press Play: physics, lights and cameras are all in the file.
@@ -213,10 +228,104 @@ truth.
 The payloads barely change the gait: 0.65-1.6 kg sits inside the base-mass
 range the policy was trained with (-1 to +3 kg). The heaviest-armed robot
 (go2_02, whose stowed arm moves the centre of mass back) is the slowest, by 5 %.
-Open loop each robot veers left about 15 % of the distance walked. Turning
-on the spot reaches about 70 % of the
+Open loop each robot veers left about 15 % of the distance walked; Nav2's
+closed loop takes care of it. Turning on the spot reaches about 70 % of the
 commanded rate.
 
+
+### Navigation
+
+`go2_01` (the scout) maps the store with RTAB-Map and navigates on that map
+with Nav2; explore_lite can drive it through every unexplored part of the
+store on its own. All three run in the `nav2` image (`docker/nav2`), every
+node in `/go2_01`, on the global `/tf`:
+
+| Service | Launch, parameters | What it does |
+| --- | --- | --- |
+| `slam` | `nav2/launch/go2_slam.launch.py`, `nav2/params/go2_rtabmap.yaml` | RTAB-Map from an empty map: the lidar cloud plus the leg odometry; publishes `/go2_01/map` and `map -> go2_01/odom` |
+| `nav2` | `nav2/launch/go2_nav.launch.py`, `nav2/params/go2_nav2.yaml` | Nav2 on RTAB-Map's live map; regulated pure pursuit that turns on the spot before driving and keeps speeds above the gait's deadband; goals on `/go2_01/goal_pose` |
+| `explore` | `nav2/launch/go2_explore.launch.py`, `nav2/params/go2_explore.yaml` | frontier exploration: sends Nav2 the most promising boundary of the known map until none is left, then returns to the start |
+
+Odometry is the simulator's leg odometry (ground truth, no drift). Lidar ICP
+odometry is weak here: the aisles are long and alike, and a 16-beam ±15° lidar
+sees little close to the robot. RTAB-Map keeps the odometry links as they are
+(1 cm, 0.2° variance) and adds a node every 0.2 m walked, none for turning on
+the spot. It closes loops by proximity with ICP seeded by the odometry, and
+drops a loop closure that corrects the odometry by more than 0.1 m or 0.02 rad,
+matches under 30 % of the points, or bends the graph (`RGBD/OptimizeMaxError`).
+
+The lidar cloud carries only x, y, z: no ring, intensity or per-point time, so
+scans are not deskewed. Each cloud is one revolution, stamped one render frame
+(0.1 s) before the pose its points are in; `scripts/lidar_latency.py` measures
+this from a recording (clouds taken while turning line up best at stamp
++ 0.10 s). `nav2/tools/cloud_restamp.py`, started with RTAB-Map, republishes
+the cloud on `/go2_01/lidar/points_restamped` with the corrected stamp, and
+RTAB-Map maps from that topic. With the raw stamps, scans taken while turning
+were rotated by up to 5°, and loop closures between them moved
+`map -> go2_01/odom` by up to 0.8 m and 8° at the robot.
+
+Each robot's `odom` frame sits at the store origin
+(`ros.odom_origin: store`), so the SLAM map lands on the store's own `map`
+frame and goals keep their meaning. With `ros.ground_truth_tf: true` and
+`MAP_SOURCE=static` the stack runs on the store map with ground-truth
+localization instead, without the `slam` service.
+
+Goals sent from another machine through the bridge, as the dashboard sends
+them (`go2_01`, results from the goal status topic and Nav2's own log), on the
+store map with ground-truth localization:
+
+| Goal | Result | Time | Distance to goal | Recoveries |
+| --- | --- | --- | --- | --- |
+| front promenade (5.0, -1.47) -> far end of aisle 2 (18.8, -1.47) | succeeded | 29.0 s | 0.16 m | none |
+| -> middle of aisle 3 (12.0, 1.47), facing the front | succeeded | 34.1 s | 0.17 m | none |
+| front promenade -> aisle 4 (15.0, 4.41) | succeeded | 69.2 s | 0.22 m | none |
+| aisle 4 -> front promenade (5.0, -1.47) | succeeded | 56.3 s | 0.18 m | none |
+
+The goal tolerance is 0.25 m: the robot cannot creep below 0.15 m/s, and with
+0.20 m it orbited the last goal for 153 s before landing inside the circle.
+The longer times are mostly turning on the spot.
+
+On RTAB-Map's live map, after a frontier exploration from an empty map with
+no driving (476 s until no frontier was left, then back to the start;
+recorded from the bridge and measured with `scripts/mcap_report.py` against
+`out/map/store_map.pgm`):
+
+| Measure | Value |
+| --- | --- |
+| reference free space known / mapped free | 99.9 % / 97.3 % of 408 m² |
+| aisles A1-A4 known | 100 % each (mapped free 98.5 / 97.1 / 96.1 / 99.4 %) |
+| SLAM obstacle cells within 0.10 m of a reference obstacle | 97.2 % (median 0.00 m, p95 0.05 m) |
+| best rigid shift between the maps | (-0.05, 0.00) m |
+| `map -> go2_01/odom` correction at the robot | 0.000 m, 0.00° (no loop closure was needed) |
+
+The extra obstacles in the SLAM map are the parked robots and the checkout
+counters, which the reference map leaves out. Goals then sent through the
+bridge on that map:
+
+| Goal | Result | Time | Distance to goal |
+| --- | --- | --- | --- |
+| far end of aisle 2 -> aisle 1 (15.0, -4.41) | succeeded | 30.3 s | 0.16 m |
+| -> front promenade (5.0, -1.47) | succeeded | 40.5 s | 0.13 m |
+| front promenade -> far end of aisle 2 (18.5, -1.47) | succeeded | 44.1 s | 0.23 m |
+| -> middle of aisle 4 (12.0, 4.41), facing the front | succeeded | 30.5 s | 0.24 m |
+
+### Recording a run
+
+`scripts/record_bridge_mcap.py` records everything the bridge serves into an
+MCAP file, message for message (CDR payloads with the bridge's own schemas), so
+Foxglove or any MCAP reader plays it back. `scripts/mcap_report.py` turns a
+recording into SLAM map snapshots, a comparison with the store map
+(`coverage.json`) and CCTV grid frames for a clip. Both run in the
+`supermarket/tools` image (`docker/tools`):
+
+```bash
+docker build -t supermarket/tools:latest docker/tools
+docker run -d --name supermarket-recorder --network host -v "$PWD":/w -w /w supermarket/tools:latest \
+  python3 scripts/record_bridge_mcap.py ws://127.0.0.1:8790 recordings/run.mcap 2700
+docker stop supermarket-recorder        # ends the file cleanly
+docker run --rm -v "$PWD":/w -w /w supermarket/tools:latest python3 scripts/mcap_report.py \
+  recordings/run.mcap out/map/store_map.yaml out/scene_manifest.json recordings/run_report
+```
 
 Each robot is `/World/Robots/<namespace>` and carries a semantic class equal
 to its model name. While serving, each publishes ground truth: `/<ns>/odom`,
@@ -334,7 +443,15 @@ scripts/
   import_d1.py           imports the D1-T URDF into usd/vendor/d1/     (Kit)
   run_sim.sh             launcher wrapper: ROS 2 environment, WebRTC endpoint
   cctv_relay.sh          JPEG republishers + WebSocket bridge (cctv-relay service)
+  run_nav.sh             starts Nav2, RTAB-Map or exploration for one robot once /clock runs
+  record_bridge_mcap.py  records everything the bridge serves into an MCAP file
+  mcap_report.py         map snapshots, map-vs-reference numbers and CCTV frames from a recording
+  lidar_latency.py       measures the lag between a lidar cloud's stamp and its pose, from a recording
 docker/cctv-relay/       ROS 2 Jazzy image for the relay
+docker/nav2/             ROS 2 Jazzy image with Nav2, RTAB-Map and explore_lite
+docker/tools/            Python image for recordings (mcap, websockets, numpy, Pillow, ffmpeg)
+nav2/                    launch files and parameters for Nav2, RTAB-Map and exploration
+  tools/cloud_restamp.py republishes the lidar cloud with the stamp of the pose it was taken from
 policy/go2_flat_terrain/ the Go2 walking policy (TorchScript) and its env.yaml
 ros/store_description/   robot meshes and URDF sources, laid out as a ROS package for the bridge
 ```
@@ -351,6 +468,10 @@ ros/store_description/   robot meshes and URDF sources, laid out as a ROS packag
 | Lidar sensor profile | Isaac Sim 5.1 sensor asset `HESAI_XT32_SD10` (`Isaac/Sensors/HESAI/XT32_SD10`), referenced; every other emitter kept; its vendor housing mesh is hidden | NVIDIA Isaac Sim asset terms |
 | Go2 walking policy | `policy/go2_flat_terrain` (`SOURCE.txt` there): trained with Isaac Lab's Go2 flat-terrain velocity task and RSL-RL; weights from this team's earlier training run | Isaac Lab and RSL-RL: BSD-3-Clause; the weights carry no separate licence |
 | Unitree Go2 URDF and meshes (`go2_description`) | https://github.com/unitreerobotics/unitree_ros, commit a3b70cae6fd4a82c0e1ece633d5c6f97e88c9d76, in `ros/store_description` (`SOURCE.txt` there) | BSD-3-Clause, Copyright 2016-2022 Unitree Robotics |
+| RTAB-Map | ROS 2 Jazzy package `ros-jazzy-rtabmap-ros` 0.23, installed in `docker/nav2` | BSD-3-Clause |
+| explore_lite (frontier exploration) | https://github.com/robo-friends/m-explore-ros2, commit 326cf8a0b487c34246bb8f3326afbcd69576dc60, built in `docker/nav2` | BSD (Copyright 2015-2016 Carlos Alvarez) |
+| mcap, websockets (Python) | PyPI, installed in `docker/tools` | MIT; BSD-3-Clause |
+| Nav2 | ROS 2 Jazzy packages `ros-jazzy-navigation2`, `ros-jazzy-nav2-bringup` 1.3.14, installed in `docker/nav2`; parameters derived from nav2_bringup's defaults | Apache-2.0 (most packages; a few are BSD or LGPL, per package) |
 | Foxglove bridge, image_transport plugins | ROS 2 Jazzy packages `ros-jazzy-foxglove-bridge`, `ros-jazzy-image-transport-plugins`, installed in `docker/cctv-relay` | MIT; BSD-3-Clause |
 | Unitree Go2, Unitree G1 (29 DoF, Dex3 hands) | Isaac Sim 5.1 asset library, `Isaac/Robots/Unitree/Go2/go2.usd` and `Isaac/Robots/Unitree/G1/g1.usd`, referenced, not copied | Unitree Robotics models under MPL-2.0 (`Isaac/Robots/Unitree/unitree-LICENSE.txt`, copyright Unitree Robotics); the USD conversions are NVIDIA Isaac Sim assets under the NVIDIA Isaac Sim license terms |
 

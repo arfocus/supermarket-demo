@@ -1,0 +1,20 @@
+# explore_lite parameters for one store robot (go2_explore.launch.py).
+# scripts/run_nav.sh replaces __NS__ with the robot's namespace. The frontier is
+# re-chosen every ~15 s (and at once when a goal is reached): the Go2 turns on
+# the spot at about 0.55 rad/s, and choosing more often makes it flip between
+# frontiers before any turn ends.
+explore:
+  ros__parameters:
+    use_sim_time: true
+    robot_base_frame: __NS__/base_link
+    costmap_topic: map
+    costmap_updates_topic: map_updates
+    return_to_init: true
+    visualize: true
+    planner_frequency: 0.07
+    progress_timeout: 40.0
+    potential_scale: 3.0
+    orientation_scale: 0.0
+    gain_scale: 1.0
+    transform_tolerance: 0.5
+    min_frontier_size: 1.0
