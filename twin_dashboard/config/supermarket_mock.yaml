@@ -1,0 +1,78 @@
+# Mock mode on the real supermarket scene outputs (fixtures/supermarket, copied from the sim host).
+# Synthetic CCTV frames and simulated robots, no ROS or simulator needed.
+server:
+  host: 0.0.0.0
+  port: 8090
+
+# Folder holding scene_manifest.json and inventory_ground_truth.json (relative to this file).
+scene:
+  dir: ../fixtures/supermarket
+
+web:
+  dist: ../web/dist
+
+source: mock
+
+# Limits applied to every camera stream sent to browsers.
+cameras:
+  max_fps: 15
+  max_width: 960
+  jpeg_quality: 72
+
+mock:
+  camera_fps: 5
+  frame_width: 640
+  frame_height: 360
+  render_threads: 2
+  # Mission each robot starts with: patrol | idle.
+  default_missions:
+    go2_01: patrol
+    go2_02: idle
+    go2_03: patrol
+    g1_01: patrol
+  stock_events: true
+  stock_event_period: 20   # seconds between random stock-outs / restocks (randomised ±40%)
+  motion_events: true
+  motion_event_period: 40  # seconds between mock "motion detected" camera alerts
+  start_battery:
+    go2_01: 82
+    go2_02: 67
+    go2_03: 74
+    g1_01: 91
+
+# Fleet. model picks the 3D model, joint names and mock gait (unitree_go2 | unitree_g1).
+# payload is what a Go2 carries (scout_360 | d1_arm | tote | none) and sets its role.
+# spawn names a spawn_points[].id in the manifest. A robots[] section in the manifest overrides
+# these entries by id (model, payload, namespace, spawn, topics).
+robots:
+  - id: go2_01
+    name: Go2 · Scout
+    model: unitree_go2
+    payload: scout_360
+    namespace: go2_01
+    spawn: start
+    software_version: 1.1.7
+    color: "#f59e0b"
+  - id: go2_02
+    name: Go2 · Arm
+    model: unitree_go2
+    payload: d1_arm
+    namespace: go2_02
+    spawn: start
+    software_version: 1.1.7
+    color: "#a78bfa"
+  - id: go2_03
+    name: Go2 · Carrier
+    model: unitree_go2
+    payload: tote
+    namespace: go2_03
+    spawn: start
+    software_version: 1.2.0-rc1
+    color: "#34d399"
+  - id: g1_01
+    name: G1 · 01
+    model: unitree_g1
+    namespace: g1_01
+    spawn: dock
+    software_version: 1.4.0-rc2
+    color: "#22d3ee"

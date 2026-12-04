@@ -1,0 +1,11522 @@
+[
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   8.229,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   8.638,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   9.046,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   9.454,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   9.863,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   10.271,
+   2.65,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   8.229,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   8.638,
+   2.65,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   9.046,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   9.454,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   9.863,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   10.271,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   8.229,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   8.638,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   9.046,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   9.454,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   9.863,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   10.271,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   8.229,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   8.638,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   9.046,
+   2.65,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   9.454,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   9.863,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N1",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   10.271,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   10.729,
+   2.65,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   11.138,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   11.546,
+   2.65,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   11.954,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   12.363,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   12.771,
+   2.65,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   10.729,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   11.138,
+   2.65,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   11.546,
+   2.65,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   11.954,
+   2.65,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   12.363,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   12.771,
+   2.65,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   10.729,
+   2.65,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   11.138,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   11.546,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   11.954,
+   2.65,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   12.363,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   12.771,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   10.729,
+   2.65,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   11.138,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   11.546,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   11.954,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   12.363,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N2",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   12.771,
+   2.65,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   13.229,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   13.638,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   14.046,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   14.454,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   14.863,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   15.271,
+   2.65,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   13.229,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   13.638,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   14.046,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   14.454,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   14.863,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   15.271,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   13.229,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   13.638,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   14.046,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   14.454,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   14.863,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   15.271,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   13.229,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   13.638,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   14.046,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   14.454,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   14.863,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N3",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   15.271,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   15.729,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   16.137,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   16.546,
+   2.65,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   16.954,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   17.363,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   17.771,
+   2.65,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   15.729,
+   2.65,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   16.137,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   16.546,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   16.954,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   17.363,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   17.771,
+   2.65,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   15.729,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   16.137,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   16.546,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   16.954,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   17.363,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   17.771,
+   2.65,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   15.729,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   16.137,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   16.546,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   16.954,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   17.363,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-N4",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   17.771,
+   2.65,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   8.229,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   8.638,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   9.046,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   9.454,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   9.863,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   10.271,
+   6.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   8.229,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   8.638,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   9.046,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   9.454,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   9.863,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   10.271,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   8.229,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   8.638,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   9.046,
+   6.4,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   9.454,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   9.863,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   10.271,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   8.229,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   8.638,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   9.046,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   9.454,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   9.863,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N1",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   10.271,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   10.729,
+   6.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   11.138,
+   6.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   11.546,
+   6.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   11.954,
+   6.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   12.363,
+   6.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   12.771,
+   6.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   10.729,
+   6.4,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   11.138,
+   6.4,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   11.546,
+   6.4,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   11.954,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   12.363,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   12.771,
+   6.4,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   10.729,
+   6.4,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   11.138,
+   6.4,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   11.546,
+   6.4,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   11.954,
+   6.4,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   12.363,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   12.771,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   10.729,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   11.138,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   11.546,
+   6.4,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   11.954,
+   6.4,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   12.363,
+   6.4,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N2",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   12.771,
+   6.4,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   13.229,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   13.638,
+   6.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   14.046,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   14.454,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   14.863,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   15.271,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   13.229,
+   6.4,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   13.638,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   14.046,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   14.454,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   14.863,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   15.271,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   13.229,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   13.638,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   14.046,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   14.454,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   14.863,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   15.271,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   13.229,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   13.638,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   14.046,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   14.454,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   14.863,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N3",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   15.271,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   15.729,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   16.137,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   16.546,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   16.954,
+   6.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   17.363,
+   6.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   17.771,
+   6.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   15.729,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   16.137,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   16.546,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   16.954,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   17.363,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   17.771,
+   6.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   15.729,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   16.137,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   16.546,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   16.954,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   17.363,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   17.771,
+   6.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   15.729,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   16.137,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   16.546,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   16.954,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   17.363,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-N4",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   17.771,
+   6.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   8.229,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   8.638,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   9.046,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   9.454,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   9.863,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   10.271,
+   5.6,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   8.229,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   8.638,
+   5.6,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   9.046,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   9.454,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   9.863,
+   5.6,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   10.271,
+   5.6,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   8.229,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   8.638,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   9.046,
+   5.6,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   9.454,
+   5.6,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   9.863,
+   5.6,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   10.271,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   8.229,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   8.638,
+   5.6,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   9.046,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   9.454,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   9.863,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S1",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   10.271,
+   5.6,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   10.729,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   11.138,
+   5.6,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   11.546,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   11.954,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   12.363,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   12.771,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   10.729,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   11.138,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   11.546,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   11.954,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   12.363,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   12.771,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   10.729,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   11.138,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   11.546,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   11.954,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   12.363,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   12.771,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   10.729,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   11.138,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   11.546,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   11.954,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   12.363,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S2",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   12.771,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   13.229,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   13.638,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   14.046,
+   5.6,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   14.454,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   14.863,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   15.271,
+   5.6,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   13.229,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   13.638,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   14.046,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   14.454,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   14.863,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   15.271,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   13.229,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   13.638,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   14.046,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   14.454,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   14.863,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   15.271,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   13.229,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   13.638,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   14.046,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   14.454,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   14.863,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S3",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   15.271,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   15.729,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   16.137,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   16.546,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   16.954,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   17.363,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   17.771,
+   5.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   15.729,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   16.137,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   16.546,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   16.954,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   17.363,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   17.771,
+   5.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   15.729,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   16.137,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10004",
+  "name": "Tomatoes Vine",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   16.546,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10001",
+  "name": "Sourdough Loaf",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   16.954,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10002",
+  "name": "Croissant 4pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   17.363,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10003",
+  "name": "Red Apples",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   17.771,
+   5.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   15.729,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   16.137,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10008",
+  "name": "Baby Spinach",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   16.546,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10005",
+  "name": "Baguette",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   16.954,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10006",
+  "name": "Bananas 1kg",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   17.363,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10007",
+  "name": "Avocados 3pk",
+  "category": "Produce & Bakery",
+  "aisle_id": "A1",
+  "shelf_id": "A1-S4",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   17.771,
+   5.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   8.229,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   8.638,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   9.046,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   9.454,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   9.863,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   10.271,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   8.229,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   8.638,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   9.046,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   9.454,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   9.863,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   10.271,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   8.229,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   8.638,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   9.046,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   9.454,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   9.863,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   10.271,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   8.229,
+   9.9,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   8.638,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   9.046,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   9.454,
+   9.9,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   9.863,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N1",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   10.271,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   10.729,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   11.138,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   11.546,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   11.954,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   12.363,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   12.771,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   10.729,
+   9.9,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   11.138,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   11.546,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   11.954,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   12.363,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   12.771,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   10.729,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   11.138,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   11.546,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   11.954,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   12.363,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   12.771,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   10.729,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   11.138,
+   9.9,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   11.546,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   11.954,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   12.363,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N2",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   12.771,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   13.229,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   13.638,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   14.046,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   14.454,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   14.863,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   15.271,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   13.229,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   13.638,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   14.046,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   14.454,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   14.863,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   15.271,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   13.229,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   13.638,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   14.046,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   14.454,
+   9.9,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   14.863,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   15.271,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   13.229,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   13.638,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   14.046,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   14.454,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   14.863,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N3",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   15.271,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   15.729,
+   9.9,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   16.137,
+   9.9,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   16.546,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   16.954,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   17.363,
+   9.9,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   17.771,
+   9.9,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   15.729,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   16.137,
+   9.9,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   16.546,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   16.954,
+   9.9,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   17.363,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   17.771,
+   9.9,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   15.729,
+   9.9,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   16.137,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   16.546,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   16.954,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   17.363,
+   9.9,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   17.771,
+   9.9,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   15.729,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   16.137,
+   9.9,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   16.546,
+   9.9,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   16.954,
+   9.9,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   17.363,
+   9.9,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-N4",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   17.771,
+   9.9,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   8.229,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   8.638,
+   9.1,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   9.046,
+   9.1,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   9.454,
+   9.1,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   9.863,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   10.271,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   8.229,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   8.638,
+   9.1,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   9.046,
+   9.1,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   9.454,
+   9.1,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   9.863,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   10.271,
+   9.1,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   8.229,
+   9.1,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   8.638,
+   9.1,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   9.046,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   9.454,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   9.863,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   10.271,
+   9.1,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   8.229,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   8.638,
+   9.1,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   9.046,
+   9.1,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   9.454,
+   9.1,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   9.863,
+   9.1,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S1",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   10.271,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   10.729,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   11.138,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   11.546,
+   9.1,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   11.954,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   12.363,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   12.771,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   10.729,
+   9.1,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   11.138,
+   9.1,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   11.546,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   11.954,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   12.363,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   12.771,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   10.729,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   11.138,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   11.546,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   11.954,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   12.363,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   12.771,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   10.729,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   11.138,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   11.546,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   11.954,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   12.363,
+   9.1,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S2",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   12.771,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   13.229,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   13.638,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   14.046,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   14.454,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   14.863,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   15.271,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   13.229,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   13.638,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   14.046,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   14.454,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   14.863,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   15.271,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   13.229,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   13.638,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   14.046,
+   9.1,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   14.454,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   14.863,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   15.271,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   13.229,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   13.638,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   14.046,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   14.454,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   14.863,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S3",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   15.271,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   15.729,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   16.137,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   16.546,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   16.954,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   17.363,
+   9.1,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   17.771,
+   9.1,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   15.729,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   16.137,
+   9.1,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   16.546,
+   9.1,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   16.954,
+   9.1,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   17.363,
+   9.1,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   17.771,
+   9.1,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   15.729,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   16.137,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10012",
+  "name": "Trail Mix",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   16.546,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10009",
+  "name": "Sparkling Water 1.5L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   16.954,
+   9.1,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10010",
+  "name": "Orange Juice 1L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   17.363,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10011",
+  "name": "Potato Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   17.771,
+   9.1,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   15.729,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   16.137,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10016",
+  "name": "Dark Chocolate",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   16.546,
+   9.1,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10013",
+  "name": "Cola 2L",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   16.954,
+   9.1,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10014",
+  "name": "Cold Brew",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   17.363,
+   9.1,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10015",
+  "name": "Tortilla Chips",
+  "category": "Beverages & Snacks",
+  "aisle_id": "A2",
+  "shelf_id": "A2-S4",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   17.771,
+   9.1,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   8.229,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   8.638,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   9.046,
+   13.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   9.454,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   9.863,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   10.271,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   8.229,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   8.638,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   9.046,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   9.454,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   9.863,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   10.271,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   8.229,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   8.638,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   9.046,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   9.454,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   9.863,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   10.271,
+   13.4,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   8.229,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   8.638,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   9.046,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   9.454,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   9.863,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N1",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   10.271,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   10.729,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   11.138,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   11.546,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   11.954,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   12.363,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   12.771,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   10.729,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   11.138,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   11.546,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   11.954,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   12.363,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   12.771,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   10.729,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   11.138,
+   13.4,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   11.546,
+   13.4,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   11.954,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   12.363,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   12.771,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   10.729,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   11.138,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   11.546,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   11.954,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   12.363,
+   13.4,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N2",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   12.771,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   13.229,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   13.638,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   14.046,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   14.454,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   14.863,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   15.271,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   13.229,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   13.638,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   14.046,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   14.454,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   14.863,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   15.271,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   13.229,
+   13.4,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   13.638,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   14.046,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   14.454,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   14.863,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   15.271,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   13.229,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   13.638,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   14.046,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   14.454,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   14.863,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N3",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   15.271,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   15.729,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   16.137,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   16.546,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   16.954,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   17.363,
+   13.4,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   17.771,
+   13.4,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   15.729,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   16.137,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   16.546,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   16.954,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   17.363,
+   13.4,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   17.771,
+   13.4,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   15.729,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   16.137,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   16.546,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   16.954,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   17.363,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   17.771,
+   13.4,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   15.729,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   16.137,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   16.546,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   16.954,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   17.363,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-N4",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   17.771,
+   13.4,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   8.229,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   8.638,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   9.046,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   9.454,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   9.863,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   10.271,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   8.229,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   8.638,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   9.046,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   9.454,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   9.863,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   10.271,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   8.229,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   8.638,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   9.046,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   9.454,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   9.863,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   10.271,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   8.229,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   8.638,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   9.046,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   9.454,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   9.863,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S1",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   10.271,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   10.729,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   11.138,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   11.546,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   11.954,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   12.363,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   12.771,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   10.729,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   11.138,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   11.546,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   11.954,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   12.363,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   12.771,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   10.729,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   11.138,
+   12.6,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   11.546,
+   12.6,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   11.954,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   12.363,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   12.771,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   10.729,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   11.138,
+   12.6,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   11.546,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   11.954,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   12.363,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S2",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   12.771,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   13.229,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   13.638,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   14.046,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   14.454,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   14.863,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   15.271,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   13.229,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   13.638,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   14.046,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   14.454,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   14.863,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   15.271,
+   12.6,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   13.229,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   13.638,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   14.046,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   14.454,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   14.863,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   15.271,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   13.229,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   13.638,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   14.046,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   14.454,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   14.863,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S3",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   15.271,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   15.729,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   16.137,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   16.546,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   16.954,
+   12.6,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   17.363,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   17.771,
+   12.6,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   15.729,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   16.137,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   16.546,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   16.954,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   17.363,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   17.771,
+   12.6,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   15.729,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   16.137,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10020",
+  "name": "Oat Flakes",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   16.546,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10017",
+  "name": "Spaghetti 500g",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   16.954,
+   12.6,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10018",
+  "name": "Olive Oil 750ml",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   17.363,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10019",
+  "name": "Black Beans Can",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   17.771,
+   12.6,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   15.729,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   16.137,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10024",
+  "name": "Peanut Butter",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   16.546,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10021",
+  "name": "Basmati Rice 1kg",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   16.954,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10022",
+  "name": "Tomato Passata",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   17.363,
+   12.6,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10023",
+  "name": "Tuna in Oil",
+  "category": "Pantry & Canned",
+  "aisle_id": "A3",
+  "shelf_id": "A3-S4",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   17.771,
+   12.6,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   8.229,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   8.638,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   9.046,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   9.454,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   9.863,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   10.271,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   8.229,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   8.638,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   9.046,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   9.454,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   9.863,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   10.271,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   8.229,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   8.638,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   9.046,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   9.454,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   9.863,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   10.271,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   8.229,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   8.638,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   9.046,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   9.454,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   9.863,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S1",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   10.271,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   10.729,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   11.138,
+   16.35,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   11.546,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   11.954,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   12.363,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   12.771,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   10.729,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   11.138,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   11.546,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   11.954,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   12.363,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   12.771,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   10.729,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   11.138,
+   16.35,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   11.546,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   11.954,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   12.363,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   12.771,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   10.729,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   11.138,
+   16.35,
+   1.35
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   11.546,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   11.954,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   12.363,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S2",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   12.771,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   13.229,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   13.638,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   14.046,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   14.454,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   14.863,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   15.271,
+   16.35,
+   0.15
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   13.229,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   13.638,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   14.046,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   14.454,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   14.863,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   15.271,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   13.229,
+   16.35,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   13.638,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   14.046,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   14.454,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   14.863,
+   16.35,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   15.271,
+   16.35,
+   0.95
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   13.229,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   13.638,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   14.046,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   14.454,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   14.863,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S3",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   15.271,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 1,
+  "slot": 1,
+  "position": [
+   15.729,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 1,
+  "slot": 2,
+  "position": [
+   16.137,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 1,
+  "slot": 3,
+  "position": [
+   16.546,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 1,
+  "slot": 4,
+  "position": [
+   16.954,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 1,
+  "slot": 5,
+  "position": [
+   17.363,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 1,
+  "slot": 6,
+  "position": [
+   17.771,
+   16.35,
+   0.15
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 2,
+  "slot": 1,
+  "position": [
+   15.729,
+   16.35,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 2,
+  "slot": 2,
+  "position": [
+   16.137,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 2,
+  "slot": 3,
+  "position": [
+   16.546,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 2,
+  "slot": 4,
+  "position": [
+   16.954,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 2,
+  "slot": 5,
+  "position": [
+   17.363,
+   16.35,
+   0.55
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 2,
+  "slot": 6,
+  "position": [
+   17.771,
+   16.35,
+   0.55
+  ],
+  "empty": true
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 3,
+  "slot": 1,
+  "position": [
+   15.729,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 3,
+  "slot": 2,
+  "position": [
+   16.137,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10028",
+  "name": "Hand Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 3,
+  "slot": 3,
+  "position": [
+   16.546,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10025",
+  "name": "Dish Soap",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 3,
+  "slot": 4,
+  "position": [
+   16.954,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10026",
+  "name": "Paper Towels 6pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 3,
+  "slot": 5,
+  "position": [
+   17.363,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10027",
+  "name": "Shampoo",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 3,
+  "slot": 6,
+  "position": [
+   17.771,
+   16.35,
+   0.95
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 4,
+  "slot": 1,
+  "position": [
+   15.729,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 4,
+  "slot": 2,
+  "position": [
+   16.137,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10032",
+  "name": "Sponges 3pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 4,
+  "slot": 3,
+  "position": [
+   16.546,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10029",
+  "name": "Laundry Pods",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 4,
+  "slot": 4,
+  "position": [
+   16.954,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10030",
+  "name": "Toilet Paper 12pk",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 4,
+  "slot": 5,
+  "position": [
+   17.363,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ },
+ {
+  "sku": "SKU-10031",
+  "name": "Toothpaste",
+  "category": "Household & Care",
+  "aisle_id": "A4",
+  "shelf_id": "A4-S4",
+  "level": 4,
+  "slot": 6,
+  "position": [
+   17.771,
+   16.35,
+   1.35
+  ],
+  "empty": false
+ }
+]
