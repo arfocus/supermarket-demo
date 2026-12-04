@@ -3508,7 +3508,7 @@
   "publish_hz": 5.0,
   "robot_state_hz": 50.0,
   "render_hz": 10.0,
-  "ground_truth_tf": true,
+  "ground_truth_tf": false,
   "odom_tf": true
  },
  "files": {

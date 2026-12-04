@@ -119,9 +119,15 @@ ros:
   # render_hz / hz frames, so every sensor rate must divide it.
   render_hz: 10.0
   # true: /tf carries map -> <ns>/odom from the simulation (ground-truth
-  # localization); false leaves map -> odom to another node. /<ns>/odom and
-  # the sensor frames are published either way.
-  ground_truth_tf: true
+  # localization). false: a SLAM stack publishes map -> odom (RTAB-Map, started
+  # by scripts/run_nav.sh slam); /<ns>/odom and the sensor frames are published either way.
+  ground_truth_tf: false
+  # true: /tf carries <ns>/odom -> <ns>/base_link from the simulation (the
+  # robot's leg odometry, ground truth). Set false when an odometry node publishes it.
+  odom_tf: true
+  # Where each robot's odom frame sits: store (the store origin, so a SLAM map
+  # starts on the store's map frame) or spawn (the robot's spawn pose).
+  odom_origin: store
   domain_id: 78
   topic_prefix: /store/cctv
 

@@ -1,0 +1,56 @@
+{
+ "maps_in_run": 415,
+ "run_seconds": 475.8,
+ "skipped_seconds_before_run": 17.8,
+ "reference_free_area_m2": 408.4,
+ "known_fraction_of_reference_free": 0.999,
+ "free_fraction_of_reference_free": 0.973,
+ "aisles": {
+  "A1": {
+   "category": "beverages",
+   "known_fraction": 1.0,
+   "free_fraction": 0.985
+  },
+  "A2": {
+   "category": "breakfast_snacks",
+   "known_fraction": 1.0,
+   "free_fraction": 0.971
+  },
+  "A3": {
+   "category": "canned_pantry",
+   "known_fraction": 1.0,
+   "free_fraction": 0.961
+  },
+  "A4": {
+   "category": "household",
+   "known_fraction": 1.0,
+   "free_fraction": 0.994
+  }
+ },
+ "slam_obstacle_cells": 31927,
+ "slam_obstacle_distance_to_reference_m": {
+  "median": 0.0,
+  "p95": 0.05,
+  "within_0.10_m": 0.972
+ },
+ "slam_free_cells_inside_reference_obstacles": 0.0036,
+ "reference_boundary_seen_fraction": 0.981,
+ "best_shift_m": {
+  "dx": -0.05,
+  "dy": 0.0,
+  "mean_distance_m": 0.031
+ },
+ "map_to_odom_correction_at_robot": {
+  "samples": 9472,
+  "position_m": {
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 0.0
+  },
+  "abs_yaw_deg": {
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 0.0
+  }
+ }
+}

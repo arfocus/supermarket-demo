@@ -1,0 +1,5 @@
+{"event": "subscribed", "topics": ["/go2_01/global_costmap/costmap", "/go2_01/local_costmap/costmap", "/go2_01/local_costmap/published_footprint", "/go2_01/navigate_to_pose/_action/status", "/go2_01/odom", "/go2_01/plan", "/go2_01/received_global_plan", "/tf"], "missing": [], "wall": 1796344549.251}
+{"event": "goal_sent", "x": 5.0, "y": -1.47, "yaw": 0.0, "topic": "/go2_01/goal_pose", "wall": 1796344552.819}
+{"event": "status", "status": "EXECUTING", "t_since_goal": 5.3, "wall": 1796344558.074}
+{"event": "status", "status": "SUCCEEDED", "t_since_goal": 40.5, "wall": 1796344593.328}
+{"event": "result", "result": "SUCCEEDED", "seconds": 40.5, "final_pose": [5.004, -1.341, 0.439], "distance_to_goal_m": 0.129, "map_to_odom": [0.0, 0.0, -0.0], "final_pose_in_map": [5.004, -1.341], "distance_to_goal_in_map_m": 0.129, "last_plan_end": [5.0, -1.47], "messages_over_bridge": {"global_costmap/costmap": 26, "local_costmap/costmap": 42, "plan": 20, "received_global_plan": 174, "local_costmap/published_footprint": 115, "odom": 1096, "navigate_to_pose/_action/status": 3, "/tf": 1539}, "wall": 1796344593.328}

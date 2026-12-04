@@ -145,9 +145,9 @@ Published by the simulator (`docker compose up`):
 | `/<ns>/cameras/{front,left,right,rear}/image_raw`, `.../camera_info` | Image `rgb8` 1280 x 720, CameraInfo (scout payload) | 10 Hz |
 | `/<ns>/lidar/points` | `sensor_msgs/msg/PointCloud2` (scout payload) | 10 Hz, one revolution per message |
 | `/<ns>/wrist_camera/image_raw`, `.../camera_info` | Image `rgb8` 640 x 480, CameraInfo (manipulator payload) | 10 Hz |
-| `/tf` | `tf2_msgs/msg/TFMessage`: per robot `map` -> `<ns>/odom` (when `ros.ground_truth_tf`, the default), `<ns>/odom` -> `<ns>/base_link` (when `ros.odom_tf`), `<ns>/base_link` -> each link of its description, and `<ns>/base_link` -> each sensor on a moving arm link | `ros.robot_state_hz` |
+| `/tf` | `tf2_msgs/msg/TFMessage`: per robot `map` -> `<ns>/odom` (only when `ros.ground_truth_tf`; by default RTAB-Map publishes it, see "Navigation"), `<ns>/odom` -> `<ns>/base_link` (when `ros.odom_tf`), `<ns>/base_link` -> each link of its description, and `<ns>/base_link` -> each sensor on a moving arm link | `ros.robot_state_hz` |
 | `/tf_static` | `tf2_msgs/msg/TFMessage`, transient local: `<ns>/base_link` -> each body- or payload-fixed sensor link, each camera link -> its optical frame | once at start |
-| `/<ns>/tf`, `/<ns>/tf_static` | the same transforms, only that robot's, for consumers that remap `/tf` into the namespace | as above |
+| `/<ns>/tf`, `/<ns>/tf_static` | the same transforms, only that robot's, for consumers that remap `/tf` into the namespace (the store's own Nav2 uses the global `/tf`) | as above |
 
 Subscribed by the simulator:
 
@@ -224,6 +224,59 @@ Every Go2 walks with a learned velocity policy (see the README). It follows
   over 5 m open loop.
 
 
+### Navigation (`go2_01`)
+
+`go2_01` maps the store with RTAB-Map and navigates on that map with Nav2;
+frontier exploration can drive it through the whole store on its own. All of
+it runs in the `nav2` image, every node in `/go2_01`, on the global `/tf`.
+
+| Service (compose) | What it runs |
+| --- | --- |
+| `slam` (profile `nav`) | RTAB-Map 0.23: maps from `/go2_01/lidar/points_restamped` and the leg odometry on TF; publishes `map -> go2_01/odom` and `/go2_01/map`. Starts from an empty map. |
+| `nav2` (profile `nav`) | Nav2 1.3.14 on RTAB-Map's live map (`MAP_SOURCE=slam`, the default), or on the store map with its own map_server (`MAP_SOURCE=static`, then set `ros.ground_truth_tf: true`) |
+| `explore` (profile `explore`, on demand) | explore_lite: sends the nearest promising frontier as a NavigateToPose goal until none is left, then returns the robot to its start |
+
+| Topic | Type | Direction |
+| --- | --- | --- |
+| `/go2_01/goal_pose` | `geometry_msgs/msg/PoseStamped`, `header.frame_id: "map"`, z ignored; stamp may be 0 | in: go to this pose (NavigateToPose); a new goal replaces the running one |
+| `/go2_01/navigate_to_pose/_action/status` | `action_msgs/msg/GoalStatusArray` | out: 2 executing, 4 succeeded, 5 canceled, 6 aborted |
+| `/go2_01/map` | `nav_msgs/msg/OccupancyGrid`, frame `map`, 0.05 m, transient local; -1 unknown, 0 free, 100 occupied | out: RTAB-Map's map, about once a second; it grows as the robot explores |
+| `/go2_01/lidar/points_restamped` | `sensor_msgs/msg/PointCloud2`, the scout lidar cloud | out, from the `slam` service: `/go2_01/lidar/points` with its stamp moved one render frame later, RTAB-Map's input |
+| `/go2_01/global_costmap/costmap`, `/go2_01/local_costmap/costmap` | `nav_msgs/msg/OccupancyGrid` (local in `go2_01/odom`, 5 x 5 m) | out, 1 Hz and 2 Hz |
+| `/go2_01/global_costmap/published_footprint`, `/go2_01/local_costmap/published_footprint` | `geometry_msgs/msg/PolygonStamped` | out |
+| `/go2_01/plan` | `nav_msgs/msg/Path`, frame `map` | out: global plan |
+| `/go2_01/received_global_plan`, `/go2_01/lookahead_point`, `/go2_01/lookahead_collision_arc` | Path, PointStamped, Path | out: the controller's local plan (regulated pure pursuit) |
+| `/go2_01/cmd_vel_nav`, `/go2_01/cmd_vel` | `geometry_msgs/msg/Twist` | out: controller output, and the collision monitor's output that drives the robot |
+| `/go2_01/explore/frontiers` | `visualization_msgs/msg/MarkerArray` | out, while exploring: the frontiers explore_lite sees |
+
+- Frames: `map` is the store's frame. Each robot's `odom` frame sits at the
+  store origin (`ros.odom_origin: store`) and RTAB-Map starts its map at the
+  first odom pose, so the SLAM map and the store's `map` coincide: goals in
+  `map` mean the same place with or without SLAM. RTAB-Map corrects
+  `map -> go2_01/odom` as it closes loops.
+- Odometry: `go2_01/odom -> go2_01/base_link` is the simulator's leg
+  odometry, which is ground truth (no drift). RTAB-Map keeps the odometry
+  links and closes loops by proximity with lidar ICP, accepting a loop
+  closure only when it corrects the odometry by at most 0.1 m and 0.02 rad.
+- The lidar cloud has only x, y, z (no ring, intensity or per-point time), so
+  scans are not deskewed: at 0.45 m/s a 0.1 s revolution skews by at most
+  4.5 cm, and turning at 0.8 rad/s it sweeps 4.6°. Each cloud is stamped one
+  render frame (1 / `ros.render_hz`) before the sensor pose its points are in.
+  The `slam` service republishes it with the corrected stamp on
+  `/<ns>/lidar/points_restamped` (`nav2/tools/cloud_restamp.py`), and RTAB-Map
+  reads that topic.
+- Goal tolerance 0.25 m, 0.5 rad. Controller: regulated pure pursuit,
+  0.45 m/s, turning on the spot (0.8 rad/s) when the path heading is more
+  than 0.6 rad off. Costmaps: the map plus the scout lidar for obstacles
+  0.10-1.9 m above the floor; 0.70 m inflation (cost scaling 3.0); the global costmap keeps
+  unknown space, and plans may cross it. The collision monitor stops only
+  motion that would bring the footprint into a lidar point within 1.2 s.
+- `/<ns>/mission` (std_msgs/String) is not served: nothing in the store
+  subscribes to it yet. A zero `Twist` on `/<ns>/cmd_vel` stops the robot for
+  0.5 s, but does not cancel a running Nav2 goal, which resumes commanding.
+- No behaviour-tree log topic: this Nav2 build publishes none. The
+  navigator's progress is in `/rosout` (node `go2_01.bt_navigator`).
+
 ### Robot sensors, frames and timestamps
 
 The fleet (default): `go2_01` with `scout_360`, `go2_02` with `manipulator_d1`,
@@ -233,7 +286,7 @@ manifest is the authoritative list.
 Frame tree of one Go2 (every frame name is prefixed with `<ns>/`):
 
 ```
-map ── odom ── base_link                  /tf (map -> odom: ros.ground_truth_tf; odom -> base_link: ros.odom_tf)
+map ── odom ── base_link                  /tf (map -> odom: RTAB-Map, or the sim with ros.ground_truth_tf; odom -> base_link: ros.odom_tf)
                  ├── <leg and payload links>   /tf (live link poses)
                  ├── imu_link                  /tf_static
          ├── camera_{front,left,right,rear}_link ── camera_*_optical   /tf_static
@@ -275,8 +328,8 @@ Three ways, best first for a dashboard:
    foxglove_bridge on TCP port **8790** (`FOXGLOVE_PORT`), WebSocket
    subprotocol `foxglove.sdk.v1`. It serves a whitelist: `/clock`, `/tf`,
    `/tf_static`, `/rosout`, every `.../compressed` image and `camera_info`,
-   and per robot `odom`, `joint_states`, `imu`, `lidar/points` and
-   `robot_description` (raw images
+   and per robot `odom`, `joint_states`, `imu`, `lidar/points`,
+   `robot_description` and every Nav2 topic in the table above (raw images
    stay on the sim host). Clients may publish (client-publish capability, JSON
    or CDR) only on `/<ns>/goal_pose`, `/<ns>/cmd_vel` and `/<ns>/mission`. Mesh
    files for the robot descriptions come through the bridge's asset fetching.
@@ -304,6 +357,7 @@ with all eight cameras publishing at 5 Hz (robot rows: measured at 30 Hz with tw
 | Robot topics on the sim host (`odom`, `joint_states` for both robots, `/tf`, `/clock`) | 29.9-30.1 Hz each |
 | Robot topics over WebSocket (`odom`, `joint_states` for both robots, `/tf`) | 29.5-29.7 Hz each |
 | Robot topics over DDS (static peer), `odom` and `joint_states` for both robots | 28.5-29.0 Hz each |
+| Nav2 goals sent as JSON PoseStamped through the WebSocket from another host | 7 goals, all succeeded (0.07-0.22 m from the goal), one more replaced by a newer goal as intended; costmaps, plans, footprint, odom and goal status all received over the WebSocket |
 
 A wired link has not been measured.
 

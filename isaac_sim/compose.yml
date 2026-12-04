@@ -130,6 +130,58 @@ services:
       JPEG_QUALITY: "${JPEG_QUALITY:-80}"
     command: ["/workspaces/supermarket/scripts/cctv_relay.sh"]
 
+  nav2:
+    # Nav2 for one robot (CONTRACT.md, "Navigation"). Started with the store:
+    #   docker compose --profile relay --profile nav up -d
+    # It waits for /clock to advance before launching.
+    profiles: ["nav"]
+    build:
+      context: docker/nav2
+    image: supermarket/nav2:latest
+    network_mode: host
+    stop_grace_period: 10s
+    volumes:
+      - .:/workspaces/supermarket:ro
+    environment:
+      ROS_DOMAIN_ID: "${ROS_DOMAIN_ID:-78}"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: "${ROS_AUTOMATIC_DISCOVERY_RANGE:-SUBNET}"
+      RMW_IMPLEMENTATION: "${RMW_IMPLEMENTATION:-rmw_fastrtps_cpp}"
+      # UDP only: this container does not share /dev/shm with the simulator.
+      FASTDDS_BUILTIN_TRANSPORTS: "UDPv4"
+      NAV_NAMESPACE: "${NAV_NAMESPACE:-go2_01}"
+      # slam: RTAB-Map's live map (run the slam service too); static: the store map.
+      MAP_SOURCE: "${MAP_SOURCE:-slam}"
+    command: ["/workspaces/supermarket/scripts/run_nav.sh", "nav"]
+
+  slam:
+    # RTAB-Map SLAM for one robot (CONTRACT.md, "Navigation"); maps from the
+    # robot's lidar and leg odometry and provides map -> <ns>/odom and <ns>/map.
+    profiles: ["nav"]
+    image: supermarket/nav2:latest
+    network_mode: host
+    stop_grace_period: 10s
+    volumes:
+      - .:/workspaces/supermarket:ro
+    environment: &nav_env
+      ROS_DOMAIN_ID: "${ROS_DOMAIN_ID:-78}"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: "${ROS_AUTOMATIC_DISCOVERY_RANGE:-SUBNET}"
+      RMW_IMPLEMENTATION: "${RMW_IMPLEMENTATION:-rmw_fastrtps_cpp}"
+      FASTDDS_BUILTIN_TRANSPORTS: "UDPv4"
+      NAV_NAMESPACE: "${NAV_NAMESPACE:-go2_01}"
+    command: ["/workspaces/supermarket/scripts/run_nav.sh", "slam"]
+
+  explore:
+    # Frontier exploration: drives the robot through every unknown part of the
+    # map with Nav2 goals, then back to its start. Started on demand:
+    #   docker compose --profile explore up -d explore
+    profiles: ["explore"]
+    image: supermarket/nav2:latest
+    network_mode: host
+    volumes:
+      - .:/workspaces/supermarket:ro
+    environment: *nav_env
+    command: ["/workspaces/supermarket/scripts/run_nav.sh", "explore"]
+
 volumes:
   supermarket-cache-kit:
   supermarket-cache-ov:

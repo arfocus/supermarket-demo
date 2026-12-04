@@ -1,0 +1,68 @@
+# RTAB-Map parameters for one store robot (go2_slam.launch.py). scripts/run_nav.sh
+# replaces __NS__ with the robot's namespace. RTAB-Map's own parameters are
+# strings. Lidar-only mapping: no cameras, the scout's 16-beam cloud, and the
+# leg odometry from TF. Odometry links are kept as they are and weighted far
+# above scan matches, because the store's aisles look alike and ICP slides
+# along them. Loops close by proximity (ICP seeded with the odometry), and a
+# proximity link is dropped when it matches poorly, corrects the odometry by
+# more than 0.1 m or 0.02 rad, or bends the graph. The map stays 2D
+# (Reg/Force3DoF: the robot walks on a flat floor).
+rtabmap:
+  ros__parameters:
+    use_sim_time: true
+    frame_id: __NS__/base_link
+    odom_frame_id: __NS__/odom
+    map_frame_id: map
+    publish_tf: true
+    subscribe_depth: false
+    subscribe_rgb: false
+    subscribe_rgbd: false
+    subscribe_scan: false
+    subscribe_scan_cloud: true
+    approx_sync: false
+    wait_for_transform: 0.3
+    map_always_update: true
+    database_path: /tmp/rtabmap___NS__.db
+    # Variance put on the odometry links (m^2 and rad^2): 1 cm and 0.2 deg.
+    odom_tf_linear_variance: 0.0001
+    odom_tf_angular_variance: 0.00001
+    Reg/Strategy: "1"
+    Reg/Force3DoF: "true"
+    RGBD/NeighborLinkRefining: "false"
+    RGBD/ProximityOdomGuess: "true"
+    RGBD/OptimizeMaxError: "3.0"
+    RGBD/ProximityBySpace: "true"
+    RGBD/ProximityPathMaxNeighbors: "10"
+    # A node every 0.2 m walked, and none for turning on the spot: the cloud has
+    # no per-point time, so a scan taken while turning at 0.8 rad/s is smeared
+    # over 4.6 deg and is not deskewed.
+    RGBD/AngularUpdate: "6.28"
+    RGBD/LinearUpdate: "0.2"
+    RGBD/CreateOccupancyGrid: "true"
+    Rtabmap/DetectionRate: "1"
+    Mem/NotLinkedNodesKept: "false"
+    Mem/STMSize: "30"
+    Kp/MaxFeatures: "-1"
+    Icp/VoxelSize: "0.1"
+    Icp/PointToPlane: "true"
+    Icp/PointToPlaneK: "20"
+    Icp/MaxCorrespondenceDistance: "0.2"
+    Icp/Iterations: "30"
+    Icp/Epsilon: "0.001"
+    Icp/CorrespondenceRatio: "0.3"
+    # Largest correction ICP may make to the odometry guess (m, rad). The odometry
+    # is exact, so a larger one is a mismatch between two look-alike aisles.
+    Icp/MaxTranslation: "0.1"
+    Icp/MaxRotation: "0.02"
+    Grid/Sensor: "0"
+    Grid/RangeMax: "10"
+    Grid/CellSize: "0.05"
+    Grid/RayTracing: "true"
+    Grid/3D: "false"
+    Grid/NormalsSegmentation: "true"
+    Grid/MaxGroundAngle: "35"
+    Grid/MaxObstacleHeight: "1.6"
+    Grid/ClusterRadius: "0.1"
+    Grid/MinClusterSize: "3"
+    Grid/FootprintLength: "0.8"
+    Grid/FootprintWidth: "0.45"

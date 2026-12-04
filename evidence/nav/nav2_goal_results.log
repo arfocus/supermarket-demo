@@ -1,0 +1,13 @@
+[bt_navigator-8] [INFO] [1796323177.715076639] [go2_01.bt_navigator]: Begin navigating from current location (4.99, -1.47) to (18.80, -1.47)
+[controller_server-3] [INFO] [1796323204.636521359] [go2_01.controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1796323204.665358948] [go2_01.bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1796323263.501651024] [go2_01.bt_navigator]: Begin navigating from current location (18.79, -1.39) to (12.00, 1.47)
+[controller_server-3] [INFO] [1796323297.422413898] [go2_01.controller_server]: Reached the goal!
+[controller_server-3] [INFO] [1796323297.432276249] [go2_01.controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1796323297.451903100] [go2_01.bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1796323719.081496222] [go2_01.bt_navigator]: Begin navigating from current location (5.02, -1.70) to (15.00, 4.41)
+[controller_server-3] [INFO] [1796323788.203025142] [go2_01.controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1796323788.231975698] [go2_01.bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1796323792.663789292] [go2_01.bt_navigator]: Begin navigating from current location (14.98, 4.48) to (5.00, -1.47)
+[controller_server-3] [INFO] [1796323848.384754540] [go2_01.controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1796323848.414045678] [go2_01.bt_navigator]: Goal succeeded

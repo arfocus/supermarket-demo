@@ -1,0 +1,165 @@
+{
+ "standing": {
+  "seconds": 10.0,
+  "robots": [
+   {
+    "namespace": "go2_01",
+    "base_z_start": 0.3498,
+    "base_z_end": 0.3193,
+    "tilt_deg": 1.21,
+    "xy_drift_m": 0.0082,
+    "min_foot_z": 0.023,
+    "joints": 12,
+    "payload": "scout_360",
+    "mass_kg": 16.619,
+    "worst_joint": "FR_calf_joint",
+    "worst_joint_error_deg": 0.16,
+    "ok": true
+   },
+   {
+    "namespace": "go2_02",
+    "base_z_start": 0.3498,
+    "base_z_end": 0.3193,
+    "tilt_deg": 1.21,
+    "xy_drift_m": 0.0066,
+    "min_foot_z": 0.023,
+    "joints": 20,
+    "payload": "manipulator_d1",
+    "mass_kg": 15.9,
+    "worst_joint": "FL_calf_joint",
+    "worst_joint_error_deg": 0.15,
+    "ok": true
+   },
+   {
+    "namespace": "go2_03",
+    "base_z_start": 0.3498,
+    "base_z_end": 0.3193,
+    "tilt_deg": 1.21,
+    "xy_drift_m": 0.0071,
+    "min_foot_z": 0.023,
+    "joints": 12,
+    "payload": "carrier_tote",
+    "mass_kg": 15.669,
+    "worst_joint": "FL_calf_joint",
+    "worst_joint_error_deg": 0.15,
+    "ok": true
+   },
+   {
+    "namespace": "g1_01",
+    "base_z_start": 0.795,
+    "base_z_end": 0.795,
+    "tilt_deg": 0.0,
+    "xy_drift_m": 0.0,
+    "min_foot_z": 0.0381,
+    "joints": 43,
+    "payload": null,
+    "mass_kg": 34.021,
+    "worst_joint": "left_hand_thumb_2_joint",
+    "worst_joint_error_deg": 0.09,
+    "ok": true
+   }
+  ],
+  "ok": true
+ },
+ "walk": {
+  "commanded_linear_mps": 0.5,
+  "commanded_yaw_radps": 0.6,
+  "robots": {
+   "go2_01": {
+    "reached_m": 5.0,
+    "time_s": 10.12,
+    "linear_mps": 0.513,
+    "linear_ratio": 1.027,
+    "yaw_radps": 0.422,
+    "yaw_ratio": 0.703,
+    "lateral_drift_m": 0.781,
+    "max_tilt_deg": 8.2,
+    "min_base_z_m": 0.312,
+    "upright": true
+   },
+   "go2_02": {
+    "reached_m": 5.0,
+    "time_s": 10.59,
+    "linear_mps": 0.485,
+    "linear_ratio": 0.971,
+    "yaw_radps": 0.43,
+    "yaw_ratio": 0.717,
+    "lateral_drift_m": 0.783,
+    "max_tilt_deg": 7.2,
+    "min_base_z_m": 0.318,
+    "upright": true
+   },
+   "go2_03": {
+    "reached_m": 5.0,
+    "time_s": 9.72,
+    "linear_mps": 0.524,
+    "linear_ratio": 1.048,
+    "yaw_radps": 0.424,
+    "yaw_ratio": 0.707,
+    "lateral_drift_m": 0.756,
+    "max_tilt_deg": 7.6,
+    "min_base_z_m": 0.316,
+    "upright": true
+   }
+  },
+  "ok": true
+ },
+ "physics": {
+  "raycasts": null,
+  "probes": [
+   {
+    "name": "quadruped_into_left_shelf",
+    "start": [
+     10.0,
+     -4.41,
+     0.25
+    ],
+    "end": [
+     10.0,
+     -3.58,
+     0.2
+    ],
+    "surface": -3.41,
+    "penetration_m": -0.015,
+    "ok": true
+   },
+   {
+    "name": "low_base_into_right_shelf",
+    "start": [
+     13.0,
+     -4.41,
+     0.07
+    ],
+    "end": [
+     13.0,
+     -5.145,
+     0.06
+    ],
+    "surface": -5.41,
+    "penetration_m": -0.015,
+    "ok": true
+   },
+   {
+    "name": "quadruped_into_endcap",
+    "start": [
+     5.285,
+     -2.94,
+     0.25
+    ],
+    "end": [
+     6.12,
+     -2.94,
+     0.2
+    ],
+    "surface": 6.485,
+    "penetration_m": -0.015,
+    "ok": true
+   }
+  ],
+  "raycasts_passed": "147/148",
+  "failures": [
+   "A3 ray at x=9.68 z=0.25 dir=(0, 1, 0): /World/Robots/go2_03/Head_lower/collisions 0.3705545961856842"
+  ],
+  "ok": false
+ }
+}
