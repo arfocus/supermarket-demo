@@ -1,0 +1,41 @@
+60 s free stand, flat floor, 200 Hz physics, policy 50 Hz
+{
+  "segment": "stand60",
+  "cmd_vx": 0,
+  "cmd_wz": 0,
+  "t_start": 0.0,
+  "duration_s": 60.0,
+  "vx_mean": 0.006,
+  "vy_mean": 0.0,
+  "wz_mean": 0.0,
+  "distance_m": 0.041,
+  "along_m": -0.04,
+  "lateral_m": -0.011,
+  "yaw_change_deg": -1.7,
+  "z_min": 0.749,
+  "z_mean": 0.755,
+  "z_max": 0.795,
+  "tilt_max_deg": 6.21,
+  "upper_err_max_deg": 1.78
+}
+
+Store floor (aisle1_front):
+{
+  "segment": "stand60",
+  "cmd_vx": 0,
+  "cmd_wz": 0,
+  "t_start": 0.0,
+  "duration_s": 60.0,
+  "vx_mean": 0.006,
+  "vy_mean": 0.0,
+  "wz_mean": -0.0,
+  "distance_m": 0.043,
+  "along_m": -0.042,
+  "lateral_m": -0.01,
+  "yaw_change_deg": -1.9,
+  "z_min": 0.749,
+  "z_mean": 0.755,
+  "z_max": 0.795,
+  "tilt_max_deg": 6.19,
+  "upper_err_max_deg": 1.79
+}

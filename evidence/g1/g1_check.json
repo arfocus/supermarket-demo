@@ -1,0 +1,37 @@
+{
+ "stand_60s": {
+  "net_drift_m": 0.0,
+  "yaw_change_deg": 0.0,
+  "pelvis_z_min_m": 0.754,
+  "pelvis_z_max_m": 0.754,
+  "tilt_max_deg": 3.21,
+  "fell": false
+ },
+ "walk_5m_0.4": {
+  "seconds": 14.28,
+  "distance_m": 5.0,
+  "speed_after_1.5s_mps": 0.391,
+  "lateral_m": 0.145,
+  "heading_change_deg": -2.8,
+  "tilt_max_deg": 7.51,
+  "fell": false
+ },
+ "turn_+0.6": {
+  "rate_after_1s_radps": 0.566,
+  "drift_m": 0.128,
+  "tilt_max_deg": 7.01,
+  "fell": false
+ },
+ "turn_-0.6": {
+  "rate_after_1s_radps": -0.627,
+  "drift_m": 0.093,
+  "tilt_max_deg": 6.37,
+  "fell": false
+ },
+ "final_pose": [
+  10.105,
+  -4.634,
+  0.754,
+  -0.492
+ ]
+}

@@ -204,9 +204,10 @@ payloads) and `g1_01` (Unitree G1).
   them (asset fetching). Every link's pose is on `/tf` from the simulation, so
   a viewer draws the model as it moves without a robot_state_publisher. The
   D1-T arm is not in `go2_02`'s description yet; the G1 has none.
-- The G1 has its pelvis fixed to the world (`fixed_base: true` in
-  `config/robot_models.yaml`), so it stands without a controller and its
-  odometry never changes. `/g1_01/cmd_vel` is not subscribed.
+- The G1 stands free and walks on `/g1_01/cmd_vel` with NVIDIA's GR00T
+  whole-body-control policies (see "Walking"). With `fixed_base: true` in
+  `config/robot_models.yaml` its pelvis is bolted to the world instead, and
+  `/g1_01/cmd_vel` is not subscribed.
 
 ### Walking
 
@@ -223,6 +224,17 @@ Every Go2 walks with a learned velocity policy (see the README). It follows
   speed 97-105 % of command, yaw 70-72 %, about 0.78 m of drift to the left
   over 5 m open loop.
 
+The G1 (`g1_01`) follows `/g1_01/cmd_vel` too (geometry_msgs/Twist in the
+pelvis frame: `linear.x`, `linear.y`, `angular.z`):
+
+- A command is held for 0.5 s; with no new message it stops, and after 0.3 s
+  of zero command the Balance policy holds it standing.
+- Limits: 0.6 m/s forward and back, 0.3 m/s sideways, 0.8 rad/s. Non-zero
+  commands below 0.15 m/s or, turning on the spot, 0.3 rad/s are raised to
+  those.
+- After a stop from 0.4 m/s it coasts about 0.17 m.
+- For 2 s after the simulation starts, the Walk policy holds the landing from
+  the 0.80 m spawn height.
 
 ### Navigation (`go2_01`)
 
