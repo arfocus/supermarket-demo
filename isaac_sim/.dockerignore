@@ -1,0 +1,9 @@
+.git
+**/node_modules
+**/__pycache__
+**/*.pyc
+tests/e2e/test-results
+tests/e2e/playwright-report
+sim/logs
+.env
+*.etli

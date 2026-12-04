@@ -1,0 +1,166 @@
+# Supermarket scene configuration.
+#
+# Units are metres and degrees. World ("map") frame: +x runs from the entrance
+# wall to the back wall, +y is to the left when facing +x, +z is up. The origin
+# is on the floor, at the inner face of the entrance wall, halfway across the
+# store's width.
+#
+# Every key here has a default in sim/store/config.py; a key that is not in
+# the defaults is rejected, so typos fail loudly.
+
+scene_id: supermarket_v1
+seed: 7
+
+store:
+  name: "FRESH MARKET"      # painted on the sign above the entrance
+  length: 26.0             # x, entrance wall to back wall (inner faces)
+  width: 18.0              # y, wall to wall (inner faces)
+  wall_height: 4.0
+  wall_thickness: 0.2
+  entrance_width: 3.2
+  entrance_height: 2.6
+  entrance_y: 4.5          # y of the doorway centre
+  ceiling: true
+  floor_tile: 0.6          # edge of one floor tile in the floor texture
+
+aisles:
+  count: 4
+  width: 2.0               # clear floor between the two shelf fronts of an aisle
+  min_width: 1.5           # scripts/check_layout.py fails below this
+  first_bay_x: 7.0         # x where the gondola runs start
+  bays: 10                 # shelving bays per run
+  bay_width: 1.25
+  center_y: 0.0            # y of the middle of the block of runs
+  # One category per aisle, in aisle order. Names refer to config/catalog.yaml.
+  categories: [beverages, breakfast_snacks, canned_pantry, household]
+
+gondola:
+  height: 1.85
+  shelf_depth: 0.45        # one side of a run
+  back_panel: 0.04
+  board_thickness: 0.025
+  levels: [0.12, 0.47, 0.82, 1.17, 1.52]   # board-top heights; the first is the base deck
+  top_clearance: 0.33      # usable height above the highest board
+  upright: 0.03            # width of the posts between bays
+  end_panel: 0.025
+  # Invisible collider along each shelf front, from the floor to this height
+  # (capped just under the second board). Stops robots climbing the base deck;
+  # it also blocks reaching into the base deck. 0 removes it.
+  nav_barrier_height: 0.44
+
+# End-caps sit against the front end of a run and face the entrance.
+# run: index of the gondola run, 0 = the run at the lowest y.
+endcaps:
+  - {run: 1, category: beverages}
+  - {run: 2, category: breakfast_snacks}
+  - {run: 3, category: household}
+
+stocking:
+  depth_units: 3           # units behind each facing, front to back
+  facing_block: [2, 4]     # facings per contiguous run of one SKU (min, max)
+  endcap_facing_block: [3, 6]
+  gap: 0.008               # space between neighbouring facings
+  front_setback: 0.015     # front of the first unit behind the shelf edge
+  height_margin: 0.012     # free space required above the tallest unit
+  out_of_stock_rate: 0.03  # chance a facing is empty
+  low_stock_rate: 0.06     # chance a facing has lost its front units
+  forced_empty: [A1-L-B02-S3-P03, A3-R-B05-S2-P02]   # always empty, if the slot exists
+  jitter_xy: 0.003         # random offset of each unit, metres
+  jitter_yaw_deg: 2.0
+
+products:
+  catalog: catalog.yaml    # relative to this file
+  use_ycb: false           # true adds YCB items, whose textures show real retail brands
+  physics: none            # none | collider | rigid
+
+checkout:
+  lanes: 3
+  x: 2.6                   # centre of the counters along x
+  first_lane_y: -7.4       # y of the first counter
+  lane_pitch: 1.7
+  counter: [2.0, 0.6, 0.9] # length (x), width (y), height
+
+lighting:
+  fixture_z: 3.7
+  strip_width: 0.25
+  strip_intensity: 9000
+  color_temperature: 4800
+  dome_intensity: 120
+
+# Security cameras. Each one is a camera prim under /World/CCTV with a visible
+# housing, published over ROS 2 by the launcher and used for the verification
+# renders. look_at is a world point the optical axis passes through.
+# aisle: N replaces the y of both position and look_at with that aisle's centre line.
+# The aisle cameras hang 0.3 m from the back wall, 16.8 deg down: the frame's
+# top edge stays just below the horizon, under the 3.7 m light strips, and the
+# whole aisle fits from its far end down to floor in front of the near shelf ends.
+cctv:
+  housing: true
+  width: 1280
+  height: 720
+  cameras:
+    - {id: cam01, name: "Entrance",        position: [0.6, -0.5, 3.3],  look_at: [2.0, 4.5, 0.8],   hfov_deg: 100}
+    - {id: cam02, name: "Checkout",        position: [0.6, -8.4, 3.3],  look_at: [3.6, -4.6, 0.6],  hfov_deg: 100}
+    - {id: cam03, name: "Front promenade", position: [5.6, 8.4, 3.3],   look_at: [6.0, -2.0, 0.5],  hfov_deg: 100}
+    - {id: cam04, name: "Aisle 1",         aisle: 1, position: [25.7, 0.0, 3.3], look_at: [14.77, 0.0, 0.0], hfov_deg: 55}
+    - {id: cam05, name: "Aisle 2",         aisle: 2, position: [25.7, 0.0, 3.3], look_at: [14.77, 0.0, 0.0], hfov_deg: 55}
+    - {id: cam06, name: "Aisle 3",         aisle: 3, position: [25.7, 0.0, 3.3], look_at: [14.77, 0.0, 0.0], hfov_deg: 55}
+    - {id: cam07, name: "Aisle 4",         aisle: 4, position: [25.7, 0.0, 3.3], look_at: [14.77, 0.0, 0.0], hfov_deg: 55}
+    - {id: cam08, name: "Back promenade",  position: [25.4, -8.4, 3.3], look_at: [19.5, 2.0, 0.4],  hfov_deg: 100}
+
+# Physics rate. The Go2 walking policy was trained at 200 Hz (its env.yaml).
+physics:
+  hz: 200.0
+
+ros:
+  publish_hz: 5.0          # per CCTV camera, image_raw and camera_info
+  robot_state_hz: 50.0     # odom, joint_states, /tf and /clock; must divide physics.hz
+  # Every camera and lidar renders at this rate; each publishes every
+  # render_hz / hz frames, so every sensor rate must divide it.
+  render_hz: 10.0
+  # true: /tf carries map -> <ns>/odom from the simulation (ground-truth
+  # localization); false leaves map -> odom to another node. /<ns>/odom and
+  # the sensor frames are published either way.
+  ground_truth_tf: true
+  domain_id: 78
+  topic_prefix: /store/cctv
+
+# Robot spawn points, published in out/scene_manifest.json and marked in the
+# stage as Xforms under /World/SpawnPoints. aisle: N puts y on that aisle's centre line.
+spawn_points:
+  - {id: start, x: 5.0, aisle: 2, yaw_deg: 0.0}
+  - {id: dock, x: 21.5, y: -7.0, yaw_deg: 90.0}
+  - {id: aisle1_front, x: 5.0, aisle: 1, yaw_deg: 0.0}
+  - {id: endcap2_front, x: 5.0, y: 0.0, yaw_deg: 0.0}
+  - {id: aisle3_front, x: 5.0, aisle: 3, yaw_deg: 0.0}
+  - {id: aisle4_front, x: 5.0, aisle: 4, yaw_deg: 0.0}
+
+# Robots added to the store. model refers to config/robot_models.yaml;
+# payload to config/payloads.yaml (omit it for none); namespace prefixes the
+# robot's topics and frames; spawn_point is an id from spawn_points. Each
+# robot is the prim /World/Robots/<namespace>.
+robot_models: robot_models.yaml
+payloads: payloads.yaml
+robots:
+  - {id: go2_01, namespace: go2_01, model: unitree_go2, payload: scout_360, spawn_point: start}
+  - {id: go2_02, namespace: go2_02, model: unitree_go2, payload: manipulator_d1, spawn_point: aisle4_front}
+  - {id: go2_03, namespace: go2_03, model: unitree_go2, payload: carrier_tote, spawn_point: aisle3_front}
+  - {id: g1_01, namespace: g1_01, model: unitree_g1, spawn_point: aisle1_front}
+
+# Verification renders, besides the CCTV views.
+render:
+  overhead: {position: [13.0, 0.0, 42.0], look_at: [13.0, 0.0, 0.0], hfov_deg: 40, width: 1600, height: 1200}   # image right = +x, image up = +y
+  # Extra fixed views: name, position, look_at, hfov_deg, width, height.
+  extra_views:
+    - {name: robot_eye_aisle2, position: [6.2, -1.47, 0.4], look_at: [12.0, -1.47, 0.45], hfov_deg: 90, width: 1280, height: 720}
+    - {name: fleet_cinematic, position: [3.0, 7.5, 1.8], look_at: [5.5, -3.0, 0.3], hfov_deg: 60, width: 1920, height: 1080}
+    - {name: human_eye_cinematic, position: [4.2, -3.6, 1.65], look_at: [9.0, 0.2, 0.9], hfov_deg: 70, width: 1920, height: 1080}
+  # A close-up of each robot from this offset (metres, in the robot's own
+  # frame: ahead, to its left, height), looking at its base. Empty list: none.
+  closeup_offset: [1.05, 0.75, 0.8]
+  warmup_frames: 90
+
+output:
+  usd: usd/supermarket.usd     # relative to the project directory
+  out_dir: out
+  map_resolution: 0.05         # occupancy grid cell, metres

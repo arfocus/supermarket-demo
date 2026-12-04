@@ -1,0 +1,84 @@
+# Product catalog: every SKU the stocker can put on a shelf.
+#
+# Two kinds of entry:
+#   source: ycb    a YCB object from the Isaac Sim 5.1 asset library, fetched into
+#                  usd/vendor/ycb by scripts/fetch_ycb.sh. size is measured from the
+#                  asset (x, y, z extents of /Root); the object's up is the asset's -y
+#                  axis. front_yaw_deg turns the printed front towards the aisle.
+#   source: drawn  a procedural shape with generated label artwork (sim/store/artwork.py).
+#                  shape: box | can | bottle | jug | roll. size: [width, depth, height]
+#                  where width runs along the shelf and depth into it.
+#
+# Brand names on drawn products are invented. YCB textures show the real retail
+# packaging the YCB set was scanned from.
+#
+# colors: [primary, secondary, text] as 0-255 RGB.
+
+categories:
+  beverages:        {label: "Beverages",          color: [30, 110, 200]}
+  breakfast_snacks: {label: "Breakfast & Snacks", color: [235, 140, 30]}
+  canned_pantry:    {label: "Canned & Pantry",    color: [200, 45, 45]}
+  household:        {label: "Household",          color: [40, 150, 90]}
+
+skus:
+  # --- beverages -----------------------------------------------------------
+  - {sku: BEV-COLA-355, name: "Fizz Cola 355 ml", category: beverages, source: drawn, shape: can,
+     size: [0.066, 0.066, 0.122], brand: "FIZZ", line: "COLA", colors: [[190, 20, 30], [250, 250, 250], [255, 255, 255]], price: 0.99}
+  - {sku: BEV-LIME-355, name: "Zest Lime Soda 355 ml", category: beverages, source: drawn, shape: can,
+     size: [0.066, 0.066, 0.122], brand: "ZEST", line: "LIME", colors: [[60, 170, 60], [235, 240, 90], [255, 255, 255]], price: 0.99}
+  - {sku: BEV-ORNG-2L, name: "Sunny Orange Soda 2 L", category: beverages, source: drawn, shape: bottle,
+     size: [0.105, 0.105, 0.31], brand: "SUNNY", line: "ORANGE", colors: [[245, 130, 20], [255, 220, 60], [255, 255, 255]], price: 2.49}
+  - {sku: BEV-WATR-1L, name: "Clearspring Water 1 L", category: beverages, source: drawn, shape: bottle,
+     size: [0.078, 0.078, 0.26], brand: "CLEARSPRING", line: "WATER", colors: [[120, 190, 235], [20, 80, 160], [255, 255, 255]], price: 0.79}
+  - {sku: BEV-JUIC-1L, name: "Sunvale Orange Juice 1 L", category: beverages, source: drawn, shape: box,
+     size: [0.095, 0.065, 0.235], brand: "SUNVALE", line: "ORANGE JUICE", colors: [[250, 200, 40], [235, 110, 20], [60, 40, 10]], price: 2.19}
+  - {sku: BEV-TEA-500, name: "Leaf Iced Tea 500 ml", category: beverages, source: drawn, shape: bottle,
+     size: [0.068, 0.068, 0.215], brand: "LEAF", line: "ICED TEA", colors: [[150, 80, 20], [120, 190, 60], [255, 255, 255]], price: 1.49}
+
+  # --- breakfast & snacks --------------------------------------------------
+  - {sku: SNK-CRKR-YCB, name: "Cracker box (YCB 003)", category: breakfast_snacks, source: ycb,
+     asset: 003_cracker_box, size: [0.164, 0.213, 0.072], front_yaw_deg: -90, price: 3.29}
+  - {sku: BKF-SUGR-YCB, name: "Sugar box (YCB 004)", category: breakfast_snacks, source: ycb,
+     asset: 004_sugar_box, size: [0.093, 0.176, 0.045], front_yaw_deg: -90, price: 1.99}
+  - {sku: SNK-PUDD-YCB, name: "Pudding mix (YCB 008)", category: breakfast_snacks, source: ycb,
+     asset: 008_pudding_box, size: [0.114, 0.090, 0.038], front_yaw_deg: -90, price: 1.29}
+  - {sku: SNK-GELA-YCB, name: "Gelatin dessert (YCB 009)", category: breakfast_snacks, source: ycb,
+     asset: 009_gelatin_box, size: [0.089, 0.073, 0.030], front_yaw_deg: -90, price: 0.99}
+  - {sku: BKF-CERL-OAT, name: "Morning Oats Cereal 500 g", category: breakfast_snacks, source: drawn, shape: box,
+     size: [0.19, 0.065, 0.28], brand: "MORNING", line: "OATS", colors: [[240, 215, 150], [170, 110, 40], [90, 50, 20]], price: 3.49}
+  - {sku: BKF-CERL-CHO, name: "Choco Crunch Cereal 375 g", category: breakfast_snacks, source: drawn, shape: box,
+     size: [0.19, 0.06, 0.27], brand: "CHOCO", line: "CRUNCH", colors: [[90, 45, 25], [240, 180, 40], [255, 255, 255]], price: 3.79}
+  - {sku: SNK-CRCK-200, name: "Golden Crackers 200 g", category: breakfast_snacks, source: drawn, shape: box,
+     size: [0.16, 0.05, 0.21], brand: "GOLDEN", line: "CRACKERS", colors: [[200, 30, 40], [250, 200, 50], [255, 255, 255]], price: 2.29}
+
+  # --- canned & pantry -----------------------------------------------------
+  - {sku: CAN-SOUP-YCB, name: "Tomato soup can (YCB 005)", category: canned_pantry, source: ycb,
+     asset: 005_tomato_soup_can, size: [0.068, 0.102, 0.068], front_yaw_deg: -90, price: 1.19}
+  - {sku: CAN-COFF-YCB, name: "Coffee can (YCB 002)", category: canned_pantry, source: ycb,
+     asset: 002_master_chef_can, size: [0.102, 0.140, 0.102], front_yaw_deg: -90, price: 6.99}
+  - {sku: CAN-TUNA-YCB, name: "Tuna can (YCB 007)", category: canned_pantry, source: ycb,
+     asset: 007_tuna_fish_can, size: [0.086, 0.034, 0.086], front_yaw_deg: -90, price: 1.49}
+  - {sku: CAN-MEAT-YCB, name: "Potted meat can (YCB 010)", category: canned_pantry, source: ycb,
+     asset: 010_potted_meat_can, size: [0.102, 0.084, 0.058], front_yaw_deg: -90, price: 2.79}
+  - {sku: PAN-MUST-YCB, name: "Mustard bottle (YCB 006)", category: canned_pantry, source: ycb,
+     asset: 006_mustard_bottle, size: [0.096, 0.191, 0.058], front_yaw_deg: -90, price: 1.89}
+  - {sku: PAN-BEAN-400, name: "Hearty Beans 400 g", category: canned_pantry, source: drawn, shape: can,
+     size: [0.074, 0.074, 0.11], brand: "HEARTY", line: "BEANS", colors: [[120, 60, 30], [240, 225, 190], [255, 255, 255]], price: 1.09}
+  - {sku: PAN-CORN-300, name: "Sweet Corn 300 g", category: canned_pantry, source: drawn, shape: can,
+     size: [0.074, 0.074, 0.11], brand: "FIELD", line: "SWEET CORN", colors: [[30, 120, 60], [250, 210, 40], [255, 255, 255]], price: 0.99}
+  - {sku: PAN-PAST-500, name: "Bella Pasta 500 g", category: canned_pantry, source: drawn, shape: box,
+     size: [0.12, 0.05, 0.20], brand: "BELLA", line: "PENNE", colors: [[30, 60, 150], [245, 245, 240], [255, 255, 255]], price: 1.59}
+
+  # --- household -----------------------------------------------------------
+  - {sku: HOU-BLCH-YCB, name: "Bleach cleanser (YCB 021)", category: household, source: ycb,
+     asset: 021_bleach_cleanser, size: [0.102, 0.251, 0.068], front_yaw_deg: -90, price: 3.49}
+  - {sku: HOU-DETR-2L, name: "Brightwash Detergent 2 L", category: household, source: drawn, shape: jug,
+     size: [0.15, 0.10, 0.28], brand: "BRIGHTWASH", line: "DETERGENT", colors: [[40, 90, 200], [250, 140, 30], [255, 255, 255]], price: 7.99}
+  - {sku: HOU-DISH-500, name: "Sparkle Dish Soap 500 ml", category: household, source: drawn, shape: bottle,
+     size: [0.07, 0.07, 0.23], brand: "SPARKLE", line: "DISH SOAP", colors: [[60, 190, 90], [250, 250, 250], [255, 255, 255]], price: 2.49}
+  - {sku: HOU-TOWL-2R, name: "Softleaf Paper Towels", category: household, source: drawn, shape: roll,
+     size: [0.12, 0.12, 0.25], brand: "SOFTLEAF", line: "TOWELS", colors: [[245, 245, 245], [40, 120, 200], [40, 120, 200]], price: 3.99}
+  - {sku: HOU-SPNG-3P, name: "Scrub Sponges 3-pack", category: household, source: drawn, shape: box,
+     size: [0.13, 0.045, 0.17], brand: "SCRUBBY", line: "SPONGES", colors: [[250, 220, 40], [40, 150, 70], [40, 40, 40]], price: 2.19}
+  - {sku: HOU-TISS-BOX, name: "Cloud Tissues", category: household, source: drawn, shape: box,
+     size: [0.235, 0.12, 0.11], brand: "CLOUD", line: "TISSUES", colors: [[170, 200, 240], [255, 255, 255], [30, 60, 130]], price: 1.79}

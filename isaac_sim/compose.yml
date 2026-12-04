@@ -1,0 +1,139 @@
+# One-command template: Isaac Sim (headless, empty stage) + the WebRTC frontend.
+# Requires an NVIDIA GPU and the NVIDIA Container Toolkit.
+#
+#   docker compose up
+#
+# Then open http://localhost:5556 and press Connect. The simulator also listens
+# on 127.0.0.1:8226 for remote Python (see sim/remote_client.py).
+
+services:
+  isaac-sim:
+    build:
+      context: .
+      dockerfile: .devcontainer/Dockerfile
+      args:
+        # The container user takes the host user's group as its primary group,
+        # which is what keeps the bind-mounted workspace writable from both
+        # sides. See the comment on this step in .devcontainer/Dockerfile.
+        HOST_GID: "${HOST_GID:-1000}"
+    image: supermarket/sim:latest
+    # Host networking, not published ports. WebRTC media is UDP and the
+    # simulator advertises its own address in ICE candidates; a NAT'd bridge
+    # network makes those candidates unreachable and the browser gets signaling
+    # but never a usable media path.
+    network_mode: host
+    # Docker defaults /dev/shm to 64 MB, which Isaac Sim's renderer will exhaust.
+    shm_size: "2gb"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - .:/workspaces/supermarket
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      # Shader and asset caches. A cold first run compiles RTX shaders and can
+      # take many minutes; these volumes make every later run far faster.
+      - supermarket-cache-kit:/isaac-sim/kit/cache
+      - supermarket-cache-ov:/isaac-sim/.cache/ov
+      - supermarket-cache-compute:/isaac-sim/.nv/ComputeCache
+      - supermarket-cache-glcache:/isaac-sim/.cache/nvidia/GLCache
+      - supermarket-logs:/isaac-sim/.nvidia-omniverse/logs
+      - supermarket-data:/isaac-sim/.local/share/ov/data
+    environment:
+      ACCEPT_EULA: "Y"
+      # ROS 2 graph of the CCTV topics; see CONTRACT.md. SUBNET discovery so
+      # hosts on the LAN can subscribe.
+      ROS_DOMAIN_ID: "${ROS_DOMAIN_ID:-78}"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: "${ROS_AUTOMATIC_DISCOVERY_RANGE:-SUBNET}"
+      RMW_IMPLEMENTATION: "${RMW_IMPLEMENTATION:-rmw_fastrtps_cpp}"
+      PRIVACY_CONSENT: "Y"
+      OMNI_KIT_ACCEPT_EULA: "YES"
+      # Public/LAN IP the browser uses to reach the WebRTC stream. It becomes
+      # Isaac Sim's livestream publicEndpointAddress (see scripts/run_sim.sh);
+      # empty means run_sim.sh detects this host's LAN IP, which is what a
+      # same-subnet client needs. Set it explicitly when detection cannot know
+      # the right answer -- behind NAT, or with several interfaces where the
+      # browser reaches the machine on a specific one.
+      ISAAC_LIVESTREAM_HOST: "${ISAAC_LIVESTREAM_HOST:-}"
+      # Shared with the webrtc service below so the two sides cannot drift.
+      ISAAC_SIGNAL_PORT: "${ISAAC_SIGNAL_PORT:-49100}"
+      ISAAC_MEDIA_PORT: "${ISAAC_MEDIA_PORT:-47998}"
+      # Whether the stream carries the Isaac Sim interface (menus, stage tree,
+      # property panels) or only the rendered viewport. Empty keeps
+      # sim/launch_supermarket.py's own default, which is the full interface.
+      #   1 / true / on   full interface
+      #   0 / false / off viewport only
+      ISAAC_SIM_UI: "${ISAAC_SIM_UI:-0}"
+      # Extra args for sim/launch_supermarket.py, e.g. "--no-reference-cube" or
+      # "--remote-scripting-port 8227".
+      SIM_EXTRA_ARGS: "${SIM_EXTRA_ARGS:-}"
+    working_dir: /workspaces/supermarket
+    # The image's ENTRYPOINT is /isaac-sim/runheadless.sh, which launches the
+    # stock streaming app. Left in place it swallows `command` as extra
+    # arguments to itself, so this project's launch script never runs -- and the
+    # symptom is deceptive: the stock app comes up, binds 49100 and streams, so
+    # everything looks right except that the scene is empty, the remote scripting
+    # socket is absent, and no [STAGE] line ever appears. Override it.
+    entrypoint: ["/bin/bash", "-lc"]
+    # $$ so compose leaves the expansion to the container's shell; unquoted so
+    # a multi-word SIM_EXTRA_ARGS splits into separate arguments.
+    command: ["exec scripts/run_sim.sh --headless $${SIM_EXTRA_ARGS}"]
+
+  webrtc:
+    # The frontend is shared by every project here, the same way ../sim_assets
+    # is. It used to be copied into each one, and the copies drifted: this one
+    # had the camera panel, that one had the Playwright hooks, neither had both.
+    # Anything a project needs to change is a VITE_* variable below -- see
+    # ../webrtc/README.md. If a variable cannot express it, add one there rather
+    # than forking the directory again.
+    build:
+      context: ../webrtc
+      dockerfile: Dockerfile
+    # One tag, so the image is built once and reused by every project.
+    image: isaac-demos/webrtc:latest
+    ports:
+      - "5556:5556"
+    environment:
+      VITE_APP_TITLE: "Isaac Sim · Supermarket"
+      VITE_ISAAC_SIM_SERVER: "${ISAAC_LIVESTREAM_HOST:-}"
+      VITE_ISAAC_SIM_SIGNAL_PORT: "${ISAAC_SIGNAL_PORT:-49100}"
+      VITE_ISAAC_SIM_MEDIA_PORT: "${ISAAC_MEDIA_PORT:-47998}"
+    depends_on:
+      - isaac-sim
+
+
+  cctv-relay:
+    # JPEG republishers and a WebSocket bridge for consumers on other hosts
+    # (CONTRACT.md). Started only with: docker compose --profile relay up cctv-relay
+    profiles: ["relay"]
+    build:
+      context: docker/cctv-relay
+    image: supermarket/cctv-relay:latest
+    network_mode: host
+    stop_grace_period: 10s
+    volumes:
+      - .:/workspaces/supermarket:ro
+    environment:
+      ROS_DOMAIN_ID: "${ROS_DOMAIN_ID:-78}"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: "${ROS_AUTOMATIC_DISCOVERY_RANGE:-SUBNET}"
+      RMW_IMPLEMENTATION: "${RMW_IMPLEMENTATION:-rmw_fastrtps_cpp}"
+      # UDP only: this container does not share /dev/shm with the simulator,
+      # and Fast DDS would otherwise try shared memory between them and get nothing.
+      FASTDDS_BUILTIN_TRANSPORTS: "UDPv4"
+      FOXGLOVE: "${FOXGLOVE:-1}"
+      FOXGLOVE_PORT: "${FOXGLOVE_PORT:-8790}"
+      FOXGLOVE_TOPIC_WHITELIST: "${FOXGLOVE_TOPIC_WHITELIST:-}"
+      FOXGLOVE_CLIENT_TOPIC_WHITELIST: "${FOXGLOVE_CLIENT_TOPIC_WHITELIST:-}"
+      JPEG_QUALITY: "${JPEG_QUALITY:-80}"
+    command: ["/workspaces/supermarket/scripts/cctv_relay.sh"]
+
+volumes:
+  supermarket-cache-kit:
+  supermarket-cache-ov:
+  supermarket-cache-compute:
+  supermarket-cache-glcache:
+  supermarket-logs:
+  supermarket-data:

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>store_description</name>
+  <version>1.0.0</version>
+  <description>Robot meshes and URDF sources for the supermarket scene, served to Foxglove by the bridge.</description>
+  <maintainer email="maintainer@example.com">supermarket scene</maintainer>
+  <license>BSD-3-Clause</license>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

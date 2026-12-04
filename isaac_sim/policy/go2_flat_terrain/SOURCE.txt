@@ -1,0 +1,14 @@
+Unitree Go2 flat-terrain velocity policy: TorchScript weights (policy.pt) and
+the training environment config (env.yaml).
+
+Trained with Isaac Lab's Go2 flat-terrain velocity task (BSD-3-Clause) and the
+RSL-RL PPO library (BSD-3-Clause), on the Isaac Sim 5.1 Go2 asset, with a
+command distribution that includes turning on the spot. Observation: base
+linear and angular velocity, projected gravity, the (vx, vy, wz) command,
+joint positions and velocities relative to the default pose, and the last
+action (48 values). Action: 12 joint position offsets, scale 0.3. 200 Hz
+physics, policy every 4th step (50 Hz), joint PD gains kp 25, kd 0.5, effort
+limit 23.5 N m. env.yaml is the source of truth for all of these.
+
+The weights come from an earlier training run of this team; they carry no
+separate licence.

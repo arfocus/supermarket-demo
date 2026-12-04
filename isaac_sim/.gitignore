@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Node / Vite
+node_modules/
+*.local
+
+# Playwright
+tests/e2e/test-results/
+tests/e2e/playwright-report/
+tests/e2e/blob-report/
+
+# Env files (keep the .example templates)
+.env
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Isaac Sim / NvStreamer logs
+sim/logs/
+*.etli
+recordings/
