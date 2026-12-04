@@ -14,6 +14,27 @@ video is made from simulation and screen capture only.
 | 5. CI/CD | Simulation regression tests that gate every change to the robot stack |
 | 6. OTA | Staged software rollout to the fleet, with health checks and rollback |
 
+![The store from a shopper's eye height](evidence/environment/human_eye_cinematic.png)
+
+## A look at the demo
+
+**The fleet console**, connected live to the simulation: the three.js twin of the store with the robots where Isaac Sim has them, the stock heatmap, the fleet and alerts panels, and the eight CCTV feeds streamed from Isaac Sim.
+
+![Fleet console with the 3D twin and live Isaac Sim CCTV](evidence/dashboard/live_operations.png)
+
+**The CCTV wall**: the eight store cameras, streamed live from Isaac Sim into the dashboard.
+
+![Live CCTV wall](evidence/dashboard/live_cctv_wall.png)
+
+| Inventory: every facing with its SKU, shelf, level and slot | The CCTV views rendered by Isaac Sim |
+| --- | --- |
+| ![Inventory panel](evidence/dashboard/inventory.png) | ![CCTV grid](evidence/environment/cctv_grid.png) |
+
+**Videos** (in the project's Google Drive evidence folder; team access needed):
+- [The scout explores and maps the whole store on its own](https://drive.google.com/file/d/1QFSl75f8ftXGxmb7VEFu6HubTNPuVVsJ/view) (six CCTV cameras, 4× speed)
+- [The scout drives to a Nav2 goal down aisle 2](https://drive.google.com/file/d/1JhxgeFs9kx2wZxqc0hboCgiNYJt_qnos/view) (CCTV camera 5)
+- [The G1 walks and turns in aisle 1](https://drive.google.com/file/d/1b4KRHeORz5CeZACyTiR9rei1JhvT9onS/view)
+
 ## Repository layout
 
 ```
